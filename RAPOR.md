@@ -19,6 +19,6 @@
 
 ## 3. Yapay zekanın yetersiz kaldığı noktalar
 - İlk yazdığı kodda tip hataları, prerender yapılandırma hatası ve hidrasyon uyuşmazlığı vardı; bunlar ancak çalıştırıp test edince ortaya çıktı → “test etmeden commit yok” kuralının önemi.
-- Gerçek bir Firebase projesi bağlanmadığı için Firebase modu denenmedi; site demo modunda (tarayıcı hafızası) test edildi.
+- Yalnızca demo modunda test ettiği sürümde, gerçek Firebase'de çıkabilecek iki zamanlama hatası kalmıştı (kayıttan sonra boş profil, girişten sonra geri yönlendirme). Gerçek proje bağlanırken bulunup düzeltildi; kayıt, sepet, sipariş ve güvenlik kuralları gerçek Firebase'de denendi.
 - Hedef siteye erişemediği için videoda yan yana karşılaştırma yok; tasarım, elimdeki önceki mağaza sürümüne bakılarak uyarlandı.
 - İsteğimi açıkça belirtmediğim yerde kendi tasarımını uydurdu; istediğim sonuca ancak örneği gösterip düzeltme isteyince ulaşıldı.
