@@ -70,10 +70,12 @@ catalog.get('/search', (req, res) => {
 catalog.get('/search/suggestions', (req, res) => {
   const term = typeof req.query.q === 'string' ? req.query.q.trim().toLowerCase() : ''
   if (term.length < 2) return send(res, [] as SearchSuggestion[])
+  // Her kelime ayrı aranır: "tabby 26" → "Tabby Shoulder Bag 26"
+  const hit = (name: string): boolean => term.split(/\s+/).every((w) => name.toLowerCase().includes(w))
   const out: SearchSuggestion[] = [
-    ...db.brands.filter((b) => b.name.toLowerCase().includes(term)).map((b): SearchSuggestion => ({ type: 'brand', label: b.name, to: `/brand/${b.slug}` })),
-    ...db.categories.filter((c) => c.name.toLowerCase().includes(term)).map((c): SearchSuggestion => ({ type: 'category', label: `${c.name}${c.parentSlug ? ` (${c.parentSlug})` : ''}`, to: `/shop/${c.slug}` })),
-    ...db.products.filter((p) => p.name.toLowerCase().includes(term)).slice(0, 6).map((p): SearchSuggestion => ({ type: 'product', label: p.name, to: `/product/${p.id}` })),
+    ...db.brands.filter((b) => hit(b.name)).map((b): SearchSuggestion => ({ type: 'brand', label: b.name, to: `/brand/${b.slug}` })),
+    ...db.categories.filter((c) => hit(c.name)).map((c): SearchSuggestion => ({ type: 'category', label: `${c.name}${c.parentSlug ? ` (${c.parentSlug})` : ''}`, to: `/shop/${c.slug}` })),
+    ...db.products.filter((p) => hit(p.name)).slice(0, 6).map((p): SearchSuggestion => ({ type: 'product', label: p.name, to: `/product/${p.id}` })),
   ]
   send(res, out.slice(0, 10))
 })
