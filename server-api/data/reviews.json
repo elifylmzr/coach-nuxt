@@ -2725,5 +2725,239 @@
     "title": "A bit small for me",
     "body": "Colour is slightly darker than in the photos but I still like it.",
     "createdAt": "2026-04-28T00:00:00.000Z"
+  },
+  {
+    "id": "rx-0-0",
+    "productId": "tabby-chain-crossbody-bag-19-cbf14",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-03T00:00:00.000Z"
+  },
+  {
+    "id": "rx-0-1",
+    "productId": "tabby-chain-crossbody-bag-19-cbf14",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "id": "rx-1-0",
+    "productId": "chelsea-shoulder-bag-30-cds58",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+    "id": "rx-1-1",
+    "productId": "chelsea-shoulder-bag-30-cds58",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-04T00:00:00.000Z"
+  },
+  {
+    "id": "rx-2-0",
+    "productId": "tabby-chain-shoulder-bag-26-in-signature-canvas-cu120",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "rx-2-1",
+    "productId": "tabby-chain-shoulder-bag-26-in-signature-canvas-cu120",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "rx-3-0",
+    "productId": "tabby-shoulder-bag-20-in-cherry-denim-cx123",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-06T00:00:00.000Z"
+  },
+  {
+    "id": "rx-3-1",
+    "productId": "tabby-shoulder-bag-20-in-cherry-denim-cx123",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  {
+    "id": "rx-4-0",
+    "productId": "brooklyn-shoulder-bag-39-in-suede-cj135",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-07T00:00:00.000Z"
+  },
+  {
+    "id": "rx-4-1",
+    "productId": "brooklyn-shoulder-bag-39-in-suede-cj135",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": "rx-5-0",
+    "productId": "rowan-top-handle-22-cw148",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-08T00:00:00.000Z"
+  },
+  {
+    "id": "rx-5-1",
+    "productId": "rowan-top-handle-22-cw148",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+    "id": "rx-6-0",
+    "productId": "coachtopia-loop-tote-cg158",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+    "id": "rx-6-1",
+    "productId": "coachtopia-loop-tote-cg158",
+    "author": "Grace P.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-09T00:00:00.000Z"
+  },
+  {
+    "id": "rx-7-0",
+    "productId": "cargo-tote-in-taupe-cj161",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "rx-7-1",
+    "productId": "cargo-tote-in-taupe-cj161",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "id": "rx-8-0",
+    "productId": "lana-shoulder-bag-23-in-suede-ck162",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+    "id": "rx-8-1",
+    "productId": "lana-shoulder-bag-23-in-suede-ck162",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-11-11T00:00:00.000Z"
+  },
+  {
+    "id": "rx-9-0",
+    "productId": "lana-shoulder-bag-23-cl163",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+    "id": "rx-9-1",
+    "productId": "lana-shoulder-bag-23-cl163",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-12T00:00:00.000Z"
+  },
+  {
+    "id": "rx-10-0",
+    "productId": "bandit-crossbody-22-cn165",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "rx-10-1",
+    "productId": "bandit-crossbody-22-cn165",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-13T00:00:00.000Z"
+  },
+  {
+    "id": "rx-11-0",
+    "productId": "denim-trucker-jacket-ci186",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-14T00:00:00.000Z"
+  },
+  {
+    "id": "rx-11-1",
+    "productId": "denim-trucker-jacket-ci186",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-14T00:00:00.000Z"
+  },
+  {
+    "id": "rx-12-0",
+    "productId": "coach-floral-eau-de-parfum-50-ml-cv199",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "rx-12-1",
+    "productId": "coach-floral-eau-de-parfum-50-ml-cv199",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-11-15T00:00:00.000Z"
   }
 ]
