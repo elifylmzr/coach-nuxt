@@ -8,7 +8,7 @@ const { redirectAfterLogin } = useAuth()
 <template>
   <div>
     <h1 class="t">Sign in</h1>
-    <p class="muted">Sign in to see your orders, favourites and saved addresses.</p>
+    <p class="muted">Sign in to see your orders, wishlist and saved addresses.</p>
     <OrganismsLoginForm @success="redirectAfterLogin" />
   </div>
 </template>
