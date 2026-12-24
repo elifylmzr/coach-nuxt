@@ -22,19 +22,25 @@ export const useAuthStore = defineStore('auth', () => {
   const applyUser = async (u: AuthUser | null, b: UserBackend): Promise<void> => {
     backend = markRaw(b)
     user.value = u
-    profile.value = u ? await b.getDoc<User>('users', u.uid) : null
+    if (profile.value?.uid !== u?.uid) profile.value = null
+    if (!u) return
+    const remote = await b.getDoc<User>('users', u.uid)
+    // Kayıt sırasında bu okuma, signUp belgeyi yazmadan önce boş dönebilir; dolu profili null ile ezme
+    if (remote && user.value?.uid === u.uid) profile.value = remote
   }
   const markReady = (): void => { ready.value = true; resolveReady() }
   /** Middleware'ler ilk oturum kontrolü bitene kadar bekler */
   const waitUntilReady = (): Promise<void> => readyPromise
 
   const signIn = async (email: string, password: string): Promise<void> => {
-    await need().signIn(email, password)
+    // Firebase oturum olayını beklemeden kullanıcıyı ata; yoksa /account middleware'i girişe geri yollayabilir
+    user.value = await need().signIn(email, password)
   }
 
   const signUp = async (data: { email: string; password: string; firstName: string; lastName: string; marketingOptIn: boolean }): Promise<void> => {
     const b = need()
     const u = await b.signUp(data.email, data.password)
+    user.value = u
     const doc: User = { uid: u.uid, email: u.email, firstName: data.firstName, lastName: data.lastName, phone: '', marketingOptIn: data.marketingOptIn, createdAt: new Date().toISOString() }
     await b.setDoc('users', u.uid, doc)
     profile.value = doc
