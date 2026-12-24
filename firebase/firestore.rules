@@ -1,0 +1,37 @@
+rules_version = '2';
+// Kural: kullanıcı yalnızca KENDİ verisine erişebilir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // users/{uid}, carts/{uid}, favorites/{uid}: belge id = kullanıcı uid
+    match /users/{uid}     { allow read, write: if isOwner(uid); }
+    match /carts/{uid}     { allow read, write: if isOwner(uid); }
+    match /favorites/{uid} { allow read, write: if isOwner(uid); }
+
+    // addresses: alan userId ile sahiplik
+    match /addresses/{id} {
+      allow read, update, delete: if isOwner(resource.data.userId);
+      allow create: if isOwner(request.resource.data.userId);
+    }
+
+    // orders: üyeler kendi siparişini okur; misafir siparişi (userId == null) yazılabilir ama okunamaz.
+    // Sipariş oluşturulduktan sonra istemci tarafından değiştirilemez.
+    match /orders/{id} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow create: if (request.resource.data.userId == null) || isOwner(request.resource.data.userId);
+      allow update, delete: if false;
+    }
+
+    // reviews: herkes okuyabilir (ürün sayfasında gösterilir), yalnızca sahibi yazar/siler
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if isOwner(request.resource.data.userId)
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5;
+      allow delete: if isOwner(resource.data.userId);
+      allow update: if false;
+    }
+  }
+}
