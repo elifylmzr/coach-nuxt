@@ -15,7 +15,7 @@
 
 <style scoped>
 .layout { min-height: 100vh; display: flex; flex-direction: column; }
-.acc { flex: 1; padding-top: 32px; }
+.acc { flex: 1; width: 100%; padding-top: 32px; }
 .acc__grid { display: grid; grid-template-columns: 240px 1fr; gap: 48px; margin-top: 16px; }
-@media (max-width: 767px) { .acc__grid { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 767px) { .acc__grid { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
 </style>
