@@ -27,4 +27,4 @@ export const expiry: ValidationRule = (v) => {
   return exp > new Date() || 'Card has expired'
 }
 export const cvc: ValidationRule = (v) => /^\d{3,4}$/.test(v.trim()) || 'Enter the 3 or 4 digit code'
-export const sameAs = (other: () => string, label: string): ValidationRule => (v) => v === other() || `${label} does not match`
+export const sameAs = (other: () => string, label: string): ValidationRule => (v) => v === other() || `${label} do not match`
