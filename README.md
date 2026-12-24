@@ -209,4 +209,4 @@ Bonus: Vitest birim testleri (12 test), erişilebilirlik (aria etiketleri, odak 
 - Ürün varyantlarında beden seçimi yoktur (yalnızca renk).
 - Lighthouse ölçümü ve canlı yayın (deploy) yapılmadı.
 - Git geçmişi 50 commit asgarisinin altındadır (yukarıdaki tablo).
-- Demo videosunda hedef siteyle yan yana karşılaştırma yoktur; süre 7,5 dakikadır ve kayıt demo modunda yapılmıştır.
+- Demo videosu 7,5 dakikadır. Gerçek siteyle yan yana karşılaştırma ve gerçek Firebase bölümü ekran görüntüleriyle, diğer akışlar demo modunda ekran kaydıyla gösterilir.
