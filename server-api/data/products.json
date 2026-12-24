@@ -1,0 +1,6180 @@
+[
+  {
+    "id": "tabby-shoulder-bag-26-ch857",
+    "slug": "tabby-shoulder-bag-26",
+    "sku": "CH857 B4/BK",
+    "name": "Tabby Shoulder Bag 26",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 47500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 26 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CH857"
+    ],
+    "dimensions": "35 (L) x 17 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "ch857-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-black-0.jpg",
+          "/images/products/tabby26-black-1.jpg",
+          "/images/products/tabby26-black-2.jpg"
+        ]
+      },
+      {
+        "id": "ch857-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-chalk-0.jpg",
+          "/images/products/tabby26-chalk-1.jpg",
+          "/images/products/tabby26-chalk-2.jpg",
+          "/images/products/tabby26-chalk-3.jpg"
+        ]
+      },
+      {
+        "id": "ch857-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-saddle-0.jpg"
+        ]
+      },
+      {
+        "id": "ch857-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-burgundy-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby26-black-0.jpg",
+      "/images/products/tabby26-black-1.jpg",
+      "/images/products/tabby26-black-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 1138,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-20T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-20-cy201",
+    "slug": "tabby-shoulder-bag-20",
+    "sku": "CY201 B4/BK",
+    "name": "Tabby Shoulder Bag 20",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 20 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CY201"
+    ],
+    "dimensions": "20 (L) x 19 (H) x 10 (W) cm",
+    "variants": [
+      {
+        "id": "cy201-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby20-b-0.jpg",
+          "/images/products/tabby20-b-1.jpg",
+          "/images/products/tabby20-b-2.jpg"
+        ]
+      },
+      {
+        "id": "cy201-brass-denim",
+        "colorName": "Brass/Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": false,
+        "images": [
+          "/images/products/tabby-denim-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby20-b-0.jpg",
+      "/images/products/tabby20-b-1.jpg",
+      "/images/products/tabby20-b-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 653,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-26-cfr23",
+    "slug": "chelsea-shoulder-bag-26",
+    "sku": "CFR23 B4/BK",
+    "name": "Chelsea Shoulder Bag 26",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 27500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 26 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Chelsea",
+      "Style number: CFR23"
+    ],
+    "dimensions": "24 (L) x 24 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "cfr23-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-26-0.jpg",
+          "/images/products/chelsea-26-1.jpg",
+          "/images/products/chelsea-26-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chelsea-26-0.jpg",
+      "/images/products/chelsea-26-1.jpg",
+      "/images/products/chelsea-26-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 4,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-18T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-28-cu068",
+    "slug": "brooklyn-shoulder-bag-28",
+    "sku": "CU068 B4/BK",
+    "name": "Brooklyn Shoulder Bag 28",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Brooklyn Shoulder Bag 28 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Brooklyn",
+      "Style number: CU068"
+    ],
+    "dimensions": "38 (L) x 20 (H) x 8 (W) cm",
+    "variants": [
+      {
+        "id": "cu068-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/brooklyn-28-0.jpg",
+          "/images/products/brooklyn-28-1.jpg",
+          "/images/products/brooklyn-28-2.jpg"
+        ]
+      },
+      {
+        "id": "cu068-brass-black-pebble",
+        "colorName": "Brass/Black Pebble",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": false,
+        "images": [
+          "/images/products/hobo-black-0.jpg"
+        ]
+      },
+      {
+        "id": "cu068-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-burgundy-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/brooklyn-28-0.jpg",
+      "/images/products/brooklyn-28-1.jpg",
+      "/images/products/brooklyn-28-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 1687,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-17T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-chain-crossbody-bag-19-cbf14",
+    "slug": "tabby-chain-crossbody-bag-19",
+    "sku": "CBF14 B4/BK",
+    "name": "Tabby Chain Crossbody Bag 19",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 27500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Chain Crossbody Bag 19 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CBF14"
+    ],
+    "dimensions": "41 (L) x 13 (H) x 9 (W) cm",
+    "variants": [
+      {
+        "id": "cbf14-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chain-xbody-0.jpg",
+          "/images/products/chain-xbody-1.jpg",
+          "/images/products/chain-xbody-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chain-xbody-0.jpg",
+      "/images/products/chain-xbody-1.jpg",
+      "/images/products/chain-xbody-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 76,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-20-cm546",
+    "slug": "tabby-shoulder-bag-20",
+    "sku": "CM546 V5BLK",
+    "name": "Tabby Shoulder Bag 20",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 20 is crafted in leather and finished in pewter/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Pewter/Black",
+      "Collection: Tabby",
+      "Style number: CM546"
+    ],
+    "dimensions": "39 (L) x 12 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cm546-pewter-black",
+        "colorName": "Pewter/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#9a9a9a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby20-a-0.jpg",
+          "/images/products/tabby20-a-1.jpg",
+          "/images/products/tabby20-a-2.jpg"
+        ]
+      },
+      {
+        "id": "cm546-pewter-denim-cherry",
+        "colorName": "Pewter/Denim Cherry",
+        "colorHex": "#3d5a80",
+        "accentHex": "#9a9a9a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-cherry-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby20-a-0.jpg",
+      "/images/products/tabby20-a-1.jpg",
+      "/images/products/tabby20-a-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#9a9a9a"
+    },
+    "rating": 4.8,
+    "reviewCount": 653,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-30-cds58",
+    "slug": "chelsea-shoulder-bag-30",
+    "sku": "CDS58 B4/BK",
+    "name": "Chelsea Shoulder Bag 30",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 30 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Chelsea",
+      "Style number: CDS58"
+    ],
+    "dimensions": "20 (L) x 23 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cds58-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-30-0.jpg",
+          "/images/products/chelsea-30-1.jpg",
+          "/images/products/chelsea-30-2.jpg"
+        ]
+      },
+      {
+        "id": "cds58-brass-olive",
+        "colorName": "Brass/Olive",
+        "colorHex": "#4f5a2e",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-olive-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chelsea-30-0.jpg",
+      "/images/products/chelsea-30-1.jpg",
+      "/images/products/chelsea-30-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 332,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "id": "jet-shoulder-bag-cam16",
+    "slug": "jet-shoulder-bag",
+    "sku": "CAM16 B4/BK",
+    "name": "Jet Shoulder Bag",
+    "brandSlug": "jet",
+    "brandName": "Jet",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 32500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Jet Shoulder Bag is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Jet collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Jet",
+      "Style number: CAM16"
+    ],
+    "dimensions": "23 (L) x 15 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cam16-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jet-0.jpg",
+          "/images/products/jet-1.jpg",
+          "/images/products/jet-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jet-0.jpg",
+      "/images/products/jet-1.jpg",
+      "/images/products/jet-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.9,
+    "reviewCount": 192,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-26-with-pillow-quilting-cp150",
+    "slug": "tabby-shoulder-bag-26-with-pillow-quilting",
+    "sku": "CP150 B4/BK",
+    "name": "Tabby Shoulder Bag 26 With Pillow Quilting",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 57500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 26 With Pillow Quilting is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CP150"
+    ],
+    "dimensions": "25 (L) x 14 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cp150-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-quilt-0.jpg",
+          "/images/products/tabby26-quilt-1.jpg",
+          "/images/products/tabby26-quilt-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby26-quilt-0.jpg",
+      "/images/products/tabby26-quilt-1.jpg",
+      "/images/products/tabby26-quilt-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 1138,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99",
+    "slug": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard",
+    "sku": "CFQ99 B4/MS",
+    "name": "Soft Tabby Shoulder Bag 20 In Crystal Signature Jacquard",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 47500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Cotton",
+    "description": "The Soft Tabby Shoulder Bag 20 In Crystal Signature Jacquard is crafted in cotton and finished in brass/mushroom. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Cotton",
+      "Colour: Brass/Mushroom",
+      "Collection: Tabby",
+      "Style number: CFQ99"
+    ],
+    "dimensions": "35 (L) x 27 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "cfq99-brass-mushroom",
+        "colorName": "Brass/Mushroom",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/soft-jacquard-0.jpg",
+          "/images/products/soft-jacquard-1.jpg",
+          "/images/products/soft-jacquard-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/soft-jacquard-0.jpg",
+      "/images/products/soft-jacquard-1.jpg",
+      "/images/products/soft-jacquard-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 653,
+    "isNew": true,
+    "isBestSeller": true,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "cotton"
+    ],
+    "createdAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-20-with-pillow-quilting-cp149",
+    "slug": "tabby-shoulder-bag-20-with-pillow-quilting",
+    "sku": "CP149 LHBLK",
+    "name": "Tabby Shoulder Bag 20 With Pillow Quilting",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 20 With Pillow Quilting is crafted in leather and finished in silver/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Silver/Black",
+      "Collection: Tabby",
+      "Style number: CP149"
+    ],
+    "dimensions": "25 (L) x 15 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cp149-silver-black",
+        "colorName": "Silver/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#b8b8b8",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby20-quilt-0.jpg",
+          "/images/products/tabby20-quilt-1.jpg",
+          "/images/products/tabby20-quilt-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby20-quilt-0.jpg",
+      "/images/products/tabby20-quilt-1.jpg",
+      "/images/products/tabby20-quilt-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#b8b8b8"
+    },
+    "rating": 4.8,
+    "reviewCount": 653,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-39-cu044",
+    "slug": "brooklyn-shoulder-bag-39",
+    "sku": "CU044 B4/BK",
+    "name": "Brooklyn Shoulder Bag 39",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Brooklyn Shoulder Bag 39 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Brooklyn",
+      "Style number: CU044"
+    ],
+    "dimensions": "28 (L) x 22 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cu044-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/brooklyn-39-0.jpg",
+          "/images/products/brooklyn-39-1.jpg",
+          "/images/products/brooklyn-39-2.jpg"
+        ]
+      },
+      {
+        "id": "cu044-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-burgundy-2-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/brooklyn-39-0.jpg",
+      "/images/products/brooklyn-39-1.jpg",
+      "/images/products/brooklyn-39-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 561,
+    "isNew": false,
+    "isBestSeller": true,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+    "slug": "tabby-chain-crossbody-bag-19-with-quilting",
+    "sku": "CBH23 B4/BK",
+    "name": "Tabby Chain Crossbody Bag 19 With Quilting",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Chain Crossbody Bag 19 With Quilting is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CBH23"
+    ],
+    "dimensions": "36 (L) x 28 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cbh23-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chain-xbody-quilt-0.jpg",
+          "/images/products/chain-xbody-quilt-1.jpg",
+          "/images/products/chain-xbody-quilt-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chain-xbody-quilt-0.jpg",
+      "/images/products/chain-xbody-quilt-1.jpg",
+      "/images/products/chain-xbody-quilt-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 76,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-30-with-chain-cds61",
+    "slug": "chelsea-shoulder-bag-30-with-chain",
+    "sku": "CDS61 B4/BK",
+    "name": "Chelsea Shoulder Bag 30 With Chain",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 37500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 30 With Chain is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Chelsea",
+      "Style number: CDS61"
+    ],
+    "dimensions": "30 (L) x 24 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cds61-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-chain-0.jpg",
+          "/images/products/chelsea-chain-1.jpg",
+          "/images/products/chelsea-chain-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chelsea-chain-0.jpg",
+      "/images/products/chelsea-chain-1.jpg",
+      "/images/products/chelsea-chain-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 332,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34",
+    "slug": "tabby-shoulder-bag-26-in-crystal-signature-jacquard",
+    "sku": "CDZ34 B4/MS",
+    "name": "Tabby Shoulder Bag 26 In Crystal Signature Jacquard",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 57500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Jacquard",
+    "description": "The Tabby Shoulder Bag 26 In Crystal Signature Jacquard is crafted in other and finished in b4/mushroom. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Signature Jacquard",
+      "Colour: B4/Mushroom",
+      "Collection: Tabby",
+      "Style number: CDZ34"
+    ],
+    "dimensions": "39 (L) x 27 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "cdz34-b4-mushroom",
+        "colorName": "B4/Mushroom",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-jacquard-0.jpg",
+          "/images/products/tabby26-jacquard-1.jpg",
+          "/images/products/tabby26-jacquard-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby26-jacquard-0.jpg",
+      "/images/products/tabby26-jacquard-1.jpg",
+      "/images/products/tabby26-jacquard-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 1138,
+    "isNew": true,
+    "isBestSeller": true,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "signature jacquard"
+    ],
+    "createdAt": "2026-12-06T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-26-cft34",
+    "slug": "brooklyn-shoulder-bag-26",
+    "sku": "CFT34 B4/BK",
+    "name": "Brooklyn Shoulder Bag 26",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 22500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Brooklyn Shoulder Bag 26 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Brooklyn",
+      "Style number: CFT34"
+    ],
+    "dimensions": "42 (L) x 28 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "cft34-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/brooklyn-26-0.jpg",
+          "/images/products/brooklyn-26-1.jpg",
+          "/images/products/brooklyn-26-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/brooklyn-26-0.jpg",
+      "/images/products/brooklyn-26-1.jpg",
+      "/images/products/brooklyn-26-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.6,
+    "reviewCount": 16,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-12-05T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-12-cq116",
+    "slug": "tabby-shoulder-bag-12",
+    "sku": "CQ116 B4/BL",
+    "name": "Tabby Shoulder Bag 12",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 25000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 12 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CQ116"
+    ],
+    "dimensions": "39 (L) x 13 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "cq116-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby20-a-0.jpg",
+          "/images/products/tabby20-a-1.jpg",
+          "/images/products/tabby20-a-2.jpg"
+        ]
+      },
+      {
+        "id": "cq116-brass-denim",
+        "colorName": "Brass/Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-denim-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby20-a-0.jpg",
+      "/images/products/tabby20-a-1.jpg",
+      "/images/products/tabby20-a-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 251,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-03-21T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-33-cr117",
+    "slug": "tabby-shoulder-bag-33",
+    "sku": "CR117 B4/BL",
+    "name": "Tabby Shoulder Bag 33",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 40000,
+    "compareAtPrice": 52500,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 33 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CR117"
+    ],
+    "dimensions": "37 (L) x 26 (H) x 6 (W) cm",
+    "variants": [
+      {
+        "id": "cr117-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-black-0.jpg",
+          "/images/products/tabby26-black-1.jpg",
+          "/images/products/tabby26-black-2.jpg"
+        ]
+      },
+      {
+        "id": "cr117-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-chalk-0.jpg",
+          "/images/products/tabby26-chalk-1.jpg",
+          "/images/products/tabby26-chalk-2.jpg",
+          "/images/products/tabby26-chalk-3.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby26-black-0.jpg",
+      "/images/products/tabby26-black-1.jpg",
+      "/images/products/tabby26-black-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 162,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "new-arrivals",
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-02-02T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-top-handle-20-cs118",
+    "slug": "tabby-top-handle-20",
+    "sku": "CS118 B4/BL",
+    "name": "Tabby Top Handle 20",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Top Handle 20 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CS118"
+    ],
+    "dimensions": "23 (L) x 22 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "cs118-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby20-b-0.jpg",
+          "/images/products/tabby20-b-1.jpg",
+          "/images/products/tabby20-b-2.jpg"
+        ]
+      },
+      {
+        "id": "cs118-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-burgundy-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby20-b-0.jpg",
+      "/images/products/tabby20-b-1.jpg",
+      "/images/products/tabby20-b-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 350,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-05-26T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-26-in-signature-canvas-ct119",
+    "slug": "tabby-shoulder-bag-26-in-signature-canvas",
+    "sku": "CT119 B4/SI",
+    "name": "Tabby Shoulder Bag 26 In Signature Canvas",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 26 In Signature Canvas is crafted in leather and finished in brass/brown black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Brown Black",
+      "Collection: Tabby",
+      "Style number: CT119"
+    ],
+    "dimensions": "30 (L) x 27 (H) x 6 (W) cm",
+    "variants": [
+      {
+        "id": "ct119-brass-brown-black",
+        "colorName": "Brass/Brown Black",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-chain-sig-0.jpg",
+          "/images/products/tabby-chain-sig-1.jpg",
+          "/images/products/tabby-chain-sig-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby-chain-sig-0.jpg",
+      "/images/products/tabby-chain-sig-1.jpg",
+      "/images/products/tabby-chain-sig-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#5a3a28",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 240,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-04-09T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-chain-shoulder-bag-26-in-signature-canvas-cu120",
+    "slug": "tabby-chain-shoulder-bag-26-in-signature-canvas",
+    "sku": "CU120 B4/SI",
+    "name": "Tabby Chain Shoulder Bag 26 In Signature Canvas",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": 49500,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Chain Shoulder Bag 26 In Signature Canvas is crafted in leather and finished in brass/brown black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Brown Black",
+      "Collection: Tabby",
+      "Style number: CU120"
+    ],
+    "dimensions": "38 (L) x 24 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "cu120-brass-brown-black",
+        "colorName": "Brass/Brown Black",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-chain-sig-0.jpg",
+          "/images/products/tabby-chain-sig-1.jpg",
+          "/images/products/tabby-chain-sig-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby-chain-sig-0.jpg",
+      "/images/products/tabby-chain-sig-1.jpg",
+      "/images/products/tabby-chain-sig-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#5a3a28",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 164,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "soft-tabby-shoulder-bag-26-cv121",
+    "slug": "soft-tabby-shoulder-bag-26",
+    "sku": "CV121 B4/SI",
+    "name": "Soft Tabby Shoulder Bag 26",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Soft Tabby Shoulder Bag 26 is crafted in leather and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Tan Rust",
+      "Collection: Tabby",
+      "Style number: CV121"
+    ],
+    "dimensions": "34 (L) x 12 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "cv121-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/soft-jacquard-0.jpg",
+          "/images/products/soft-jacquard-1.jpg",
+          "/images/products/soft-jacquard-2.jpg"
+        ]
+      },
+      {
+        "id": "cv121-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-saddle-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/soft-jacquard-0.jpg",
+      "/images/products/soft-jacquard-1.jpg",
+      "/images/products/soft-jacquard-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 68,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-26-in-denim-cw122",
+    "slug": "tabby-shoulder-bag-26-in-denim",
+    "sku": "CW122 B4/DE",
+    "name": "Tabby Shoulder Bag 26 In Denim",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 26 In Denim is crafted in leather and finished in brass/denim. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Denim",
+      "Collection: Tabby",
+      "Style number: CW122"
+    ],
+    "dimensions": "18 (L) x 25 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cw122-brass-denim",
+        "colorName": "Brass/Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-denim-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby-denim-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#3d5a80",
+      "accent": "#c9a14a"
+    },
+    "rating": 3.8,
+    "reviewCount": 81,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-11-14T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-20-in-cherry-denim-cx123",
+    "slug": "tabby-shoulder-bag-20-in-cherry-denim",
+    "sku": "CX123 B4/DE",
+    "name": "Tabby Shoulder Bag 20 In Cherry Denim",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 42500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 20 In Cherry Denim is crafted in leather and finished in brass/denim. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Denim",
+      "Collection: Tabby",
+      "Style number: CX123"
+    ],
+    "dimensions": "32 (L) x 17 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cx123-brass-denim",
+        "colorName": "Brass/Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-cherry-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby-cherry-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#3d5a80",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.4,
+    "reviewCount": 230,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-26-with-snakeskin-detail-cy124",
+    "slug": "tabby-shoulder-bag-26-with-snakeskin-detail",
+    "sku": "CY124 B4/SA",
+    "name": "Tabby Shoulder Bag 26 With Snakeskin Detail",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 59500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 26 With Snakeskin Detail is crafted in leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Tabby",
+      "Style number: CY124"
+    ],
+    "dimensions": "22 (L) x 25 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cy124-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-saddle-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby26-saddle-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 91,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-02-17T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-pillow-shoulder-bag-18-cz125",
+    "slug": "tabby-pillow-shoulder-bag-18",
+    "sku": "CZ125 B4/BL",
+    "name": "Tabby Pillow Shoulder Bag 18",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 25000,
+    "compareAtPrice": 35000,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Pillow Shoulder Bag 18 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CZ125"
+    ],
+    "dimensions": "32 (L) x 21 (H) x 9 (W) cm",
+    "variants": [
+      {
+        "id": "cz125-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby20-quilt-0.jpg",
+          "/images/products/tabby20-quilt-1.jpg",
+          "/images/products/tabby20-quilt-2.jpg"
+        ]
+      },
+      {
+        "id": "cz125-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby26-quilt-0.jpg",
+          "/images/products/tabby26-quilt-1.jpg",
+          "/images/products/tabby26-quilt-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby20-quilt-0.jpg",
+      "/images/products/tabby20-quilt-1.jpg",
+      "/images/products/tabby20-quilt-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 224,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-07-05T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "slug": "tabby-shoulder-bag-20-in-burgundy",
+    "sku": "CA126 B4/BU",
+    "name": "Tabby Shoulder Bag 20 In Burgundy",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Shoulder Bag 20 In Burgundy is crafted in leather and finished in brass/burgundy. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Burgundy",
+      "Collection: Tabby",
+      "Style number: CA126"
+    ],
+    "dimensions": "35 (L) x 16 (H) x 8 (W) cm",
+    "variants": [
+      {
+        "id": "ca126-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-burgundy-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby-burgundy-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#6e1f2d",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 74,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-09-14T00:00:00.000Z"
+  },
+  {
+    "id": "soft-tabby-shoulder-bag-20-cb127",
+    "slug": "soft-tabby-shoulder-bag-20",
+    "sku": "CB127 B4/SI",
+    "name": "Soft Tabby Shoulder Bag 20",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Soft Tabby Shoulder Bag 20 is crafted in leather and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Tan Rust",
+      "Collection: Tabby",
+      "Style number: CB127"
+    ],
+    "dimensions": "40 (L) x 27 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cb127-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/soft-jacquard-0.jpg",
+          "/images/products/soft-jacquard-1.jpg",
+          "/images/products/soft-jacquard-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/soft-jacquard-0.jpg",
+      "/images/products/soft-jacquard-1.jpg",
+      "/images/products/soft-jacquard-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 25,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-chain-crossbody-bag-19-in-signature-canvas-cc128",
+    "slug": "tabby-chain-crossbody-bag-19-in-signature-canvas",
+    "sku": "CC128 B4/SI",
+    "name": "Tabby Chain Crossbody Bag 19 In Signature Canvas",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 29500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Chain Crossbody Bag 19 In Signature Canvas is crafted in leather and finished in brass/brown black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Brown Black",
+      "Collection: Tabby",
+      "Style number: CC128"
+    ],
+    "dimensions": "18 (L) x 15 (H) x 9 (W) cm",
+    "variants": [
+      {
+        "id": "cc128-brass-brown-black",
+        "colorName": "Brass/Brown Black",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-chain-sig-0.jpg",
+          "/images/products/tabby-chain-sig-1.jpg",
+          "/images/products/tabby-chain-sig-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tabby-chain-sig-0.jpg",
+      "/images/products/tabby-chain-sig-1.jpg",
+      "/images/products/tabby-chain-sig-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#5a3a28",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 99,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-09-23T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-crossbody-wristlet-cd129",
+    "slug": "tabby-crossbody-wristlet",
+    "sku": "CD129 B4/BL",
+    "name": "Tabby Crossbody Wristlet",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 19500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Crossbody Wristlet is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CD129"
+    ],
+    "dimensions": "28 (L) x 14 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cd129-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chain-xbody-0.jpg",
+          "/images/products/chain-xbody-1.jpg",
+          "/images/products/chain-xbody-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chain-xbody-0.jpg",
+      "/images/products/chain-xbody-1.jpg",
+      "/images/products/chain-xbody-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 3.5,
+    "reviewCount": 85,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-02-11T00:00:00.000Z"
+  },
+  {
+    "id": "tabby-camera-bag-ce130",
+    "slug": "tabby-camera-bag",
+    "sku": "CE130 B4/BL",
+    "name": "Tabby Camera Bag",
+    "brandSlug": "tabby",
+    "brandName": "Tabby",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 32500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Tabby Camera Bag is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Tabby",
+      "Style number: CE130"
+    ],
+    "dimensions": "22 (L) x 14 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "ce130-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chain-xbody-quilt-0.jpg",
+          "/images/products/chain-xbody-quilt-1.jpg",
+          "/images/products/chain-xbody-quilt-2.jpg"
+        ]
+      },
+      {
+        "id": "ce130-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chain-xbody-0.jpg",
+          "/images/products/chain-xbody-1.jpg",
+          "/images/products/chain-xbody-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chain-xbody-quilt-0.jpg",
+      "/images/products/chain-xbody-quilt-1.jpg",
+      "/images/products/chain-xbody-quilt-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 3.3,
+    "reviewCount": 256,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals",
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-06-18T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-23-cf131",
+    "slug": "brooklyn-shoulder-bag-23",
+    "sku": "CF131 B4/BL",
+    "name": "Brooklyn Shoulder Bag 23",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 25000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Brooklyn Shoulder Bag 23 is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Brooklyn",
+      "Style number: CF131"
+    ],
+    "dimensions": "42 (L) x 15 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cf131-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-black-0.jpg"
+        ]
+      },
+      {
+        "id": "cf131-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-burgundy-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hobo-black-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 23,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-03-21T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-33-cg132",
+    "slug": "brooklyn-shoulder-bag-33",
+    "sku": "CG132 B4/BL",
+    "name": "Brooklyn Shoulder Bag 33",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 32000,
+    "compareAtPrice": 39500,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Brooklyn Shoulder Bag 33 is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Brooklyn",
+      "Style number: CG132"
+    ],
+    "dimensions": "39 (L) x 29 (H) x 10 (W) cm",
+    "variants": [
+      {
+        "id": "cg132-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/brooklyn-28-0.jpg",
+          "/images/products/brooklyn-28-1.jpg",
+          "/images/products/brooklyn-28-2.jpg"
+        ]
+      },
+      {
+        "id": "cg132-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-burgundy-2-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/brooklyn-28-0.jpg",
+      "/images/products/brooklyn-28-1.jpg",
+      "/images/products/brooklyn-28-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 303,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-05-07T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-hobo-30-ch133",
+    "slug": "brooklyn-hobo-30",
+    "sku": "CH133 B4/BU",
+    "name": "Brooklyn Hobo 30",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 37500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Brooklyn Hobo 30 is crafted in pebble leather and finished in brass/burgundy. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Burgundy",
+      "Collection: Brooklyn",
+      "Style number: CH133"
+    ],
+    "dimensions": "19 (L) x 17 (H) x 7 (W) cm",
+    "variants": [
+      {
+        "id": "ch133-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-burgundy-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hobo-burgundy-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#6e1f2d",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 311,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-05-02T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-28-in-burgundy-ci134",
+    "slug": "brooklyn-shoulder-bag-28-in-burgundy",
+    "sku": "CI134 B4/BU",
+    "name": "Brooklyn Shoulder Bag 28 In Burgundy",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Brooklyn Shoulder Bag 28 In Burgundy is crafted in pebble leather and finished in brass/burgundy. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Burgundy",
+      "Collection: Brooklyn",
+      "Style number: CI134"
+    ],
+    "dimensions": "39 (L) x 28 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "ci134-brass-burgundy",
+        "colorName": "Brass/Burgundy",
+        "colorHex": "#6e1f2d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-burgundy-2-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hobo-burgundy-2-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#6e1f2d",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 49,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-04-11T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-39-in-suede-cj135",
+    "slug": "brooklyn-shoulder-bag-39-in-suede",
+    "sku": "CJ135 B4/SA",
+    "name": "Brooklyn Shoulder Bag 39 In Suede",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Brooklyn Shoulder Bag 39 In Suede is crafted in pebble leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Brooklyn",
+      "Style number: CJ135"
+    ],
+    "dimensions": "36 (L) x 15 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cj135-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-suede-0.jpg",
+          "/images/products/shoulder-suede-1.jpg",
+          "/images/products/shoulder-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/shoulder-suede-0.jpg",
+      "/images/products/shoulder-suede-1.jpg",
+      "/images/products/shoulder-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 295,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-03-02T00:00:00.000Z"
+  },
+  {
+    "id": "brooklyn-shoulder-bag-23-in-black-pebble-ck136",
+    "slug": "brooklyn-shoulder-bag-23-in-black-pebble",
+    "sku": "CK136 B4/BL",
+    "name": "Brooklyn Shoulder Bag 23 In Black Pebble",
+    "brandSlug": "brooklyn",
+    "brandName": "Brooklyn",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 18500,
+    "compareAtPrice": 25000,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Brooklyn Shoulder Bag 23 In Black Pebble is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Brooklyn",
+      "Style number: CK136"
+    ],
+    "dimensions": "27 (L) x 22 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "ck136-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-black-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hobo-black-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 72,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-23-cl137",
+    "slug": "chelsea-shoulder-bag-23",
+    "sku": "CL137 B4/BL",
+    "name": "Chelsea Shoulder Bag 23",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 25000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 23 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Chelsea",
+      "Style number: CL137"
+    ],
+    "dimensions": "40 (L) x 29 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cl137-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-black-0.jpg",
+          "/images/products/shoulder-black-1.jpg",
+          "/images/products/shoulder-black-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/shoulder-black-0.jpg",
+      "/images/products/shoulder-black-1.jpg",
+      "/images/products/shoulder-black-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 314,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-09-04T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-30-in-suede-cm138",
+    "slug": "chelsea-shoulder-bag-30-in-suede",
+    "sku": "CM138 B4/SA",
+    "name": "Chelsea Shoulder Bag 30 In Suede",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 30 In Suede is crafted in leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Chelsea",
+      "Style number: CM138"
+    ],
+    "dimensions": "33 (L) x 17 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cm138-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-suede-0.jpg",
+          "/images/products/shoulder-suede-1.jpg",
+          "/images/products/shoulder-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/shoulder-suede-0.jpg",
+      "/images/products/shoulder-suede-1.jpg",
+      "/images/products/shoulder-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 196,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-30-in-olive-cn139",
+    "slug": "chelsea-shoulder-bag-30-in-olive",
+    "sku": "CN139 B4/FO",
+    "name": "Chelsea Shoulder Bag 30 In Olive",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 30 In Olive is crafted in leather and finished in brass/forest. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Forest",
+      "Collection: Chelsea",
+      "Style number: CN139"
+    ],
+    "dimensions": "19 (L) x 25 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "cn139-brass-forest",
+        "colorName": "Brass/Forest",
+        "colorHex": "#4f5a2e",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-olive-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chelsea-olive-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#4f5a2e",
+      "accent": "#c9a14a"
+    },
+    "rating": 3,
+    "reviewCount": 23,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-08-26T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-shoulder-bag-26-with-chain-co140",
+    "slug": "chelsea-shoulder-bag-26-with-chain",
+    "sku": "CO140 B4/BL",
+    "name": "Chelsea Shoulder Bag 26 With Chain",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 32500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Shoulder Bag 26 With Chain is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Chelsea",
+      "Style number: CO140"
+    ],
+    "dimensions": "38 (L) x 25 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "co140-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-chain-0.jpg",
+          "/images/products/chelsea-chain-1.jpg",
+          "/images/products/chelsea-chain-2.jpg"
+        ]
+      },
+      {
+        "id": "co140-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-26-0.jpg",
+          "/images/products/chelsea-26-1.jpg",
+          "/images/products/chelsea-26-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chelsea-chain-0.jpg",
+      "/images/products/chelsea-chain-1.jpg",
+      "/images/products/chelsea-chain-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 3.5,
+    "reviewCount": 245,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-10-26T00:00:00.000Z"
+  },
+  {
+    "id": "chelsea-baguette-bag-cp141",
+    "slug": "chelsea-baguette-bag",
+    "sku": "CP141 B4/BL",
+    "name": "Chelsea Baguette Bag",
+    "brandSlug": "chelsea",
+    "brandName": "Chelsea",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 29500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Chelsea Baguette Bag is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Chelsea",
+      "Style number: CP141"
+    ],
+    "dimensions": "23 (L) x 17 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cp141-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/chelsea-26-0.jpg",
+          "/images/products/chelsea-26-1.jpg",
+          "/images/products/chelsea-26-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/chelsea-26-0.jpg",
+      "/images/products/chelsea-26-1.jpg",
+      "/images/products/chelsea-26-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 344,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-06-18T00:00:00.000Z"
+  },
+  {
+    "id": "jet-shoulder-bag-30-cq142",
+    "slug": "jet-shoulder-bag-30",
+    "sku": "CQ142 B4/BL",
+    "name": "Jet Shoulder Bag 30",
+    "brandSlug": "jet",
+    "brandName": "Jet",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 37500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Jet Shoulder Bag 30 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Jet collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Jet",
+      "Style number: CQ142"
+    ],
+    "dimensions": "25 (L) x 20 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "cq142-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jet-0.jpg",
+          "/images/products/jet-1.jpg",
+          "/images/products/jet-2.jpg"
+        ]
+      },
+      {
+        "id": "cq142-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-black-0.jpg",
+          "/images/products/shoulder-black-1.jpg",
+          "/images/products/shoulder-black-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jet-0.jpg",
+      "/images/products/jet-1.jpg",
+      "/images/products/jet-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 103,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-06-05T00:00:00.000Z"
+  },
+  {
+    "id": "jet-shoulder-bag-in-suede-cr143",
+    "slug": "jet-shoulder-bag-in-suede",
+    "sku": "CR143 B4/SA",
+    "name": "Jet Shoulder Bag In Suede",
+    "brandSlug": "jet",
+    "brandName": "Jet",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Jet Shoulder Bag In Suede is crafted in leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Jet collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Jet",
+      "Style number: CR143"
+    ],
+    "dimensions": "22 (L) x 16 (H) x 6 (W) cm",
+    "variants": [
+      {
+        "id": "cr143-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-suede-0.jpg",
+          "/images/products/shoulder-suede-1.jpg",
+          "/images/products/shoulder-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/shoulder-suede-0.jpg",
+      "/images/products/shoulder-suede-1.jpg",
+      "/images/products/shoulder-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 215,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-08-14T00:00:00.000Z"
+  },
+  {
+    "id": "jet-mini-shoulder-bag-cs144",
+    "slug": "jet-mini-shoulder-bag",
+    "sku": "CS144 B4/BL",
+    "name": "Jet Mini Shoulder Bag",
+    "brandSlug": "jet",
+    "brandName": "Jet",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 25000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Jet Mini Shoulder Bag is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Jet collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Black",
+      "Collection: Jet",
+      "Style number: CS144"
+    ],
+    "dimensions": "36 (L) x 25 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "cs144-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jet-0.jpg",
+          "/images/products/jet-1.jpg",
+          "/images/products/jet-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jet-0.jpg",
+      "/images/products/jet-1.jpg",
+      "/images/products/jet-2.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 8,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "rowan-satchel-in-signature-canvas-ct145",
+    "slug": "rowan-satchel-in-signature-canvas",
+    "sku": "CT145 B4/SI",
+    "name": "Rowan Satchel In Signature Canvas",
+    "brandSlug": "rowan",
+    "brandName": "Rowan",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Rowan Satchel In Signature Canvas is crafted in leather and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Rowan collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Tan Rust",
+      "Collection: Rowan",
+      "Style number: CT145"
+    ],
+    "dimensions": "27 (L) x 22 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "ct145-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/satchel-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 210,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-08-18T00:00:00.000Z"
+  },
+  {
+    "id": "rowan-satchel-cu146",
+    "slug": "rowan-satchel",
+    "sku": "CU146 B4/CH",
+    "name": "Rowan Satchel",
+    "brandSlug": "rowan",
+    "brandName": "Rowan",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 37500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Rowan Satchel is crafted in leather and finished in brass/chalk. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Rowan collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Chalk",
+      "Collection: Rowan",
+      "Style number: CU146"
+    ],
+    "dimensions": "23 (L) x 28 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "cu146-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-chalk-0.jpg"
+        ]
+      },
+      {
+        "id": "cu146-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-suede-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/satchel-chalk-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 3,
+    "reviewCount": 225,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "rowan-satchel-in-suede-cv147",
+    "slug": "rowan-satchel-in-suede",
+    "sku": "CV147 B4/SA",
+    "name": "Rowan Satchel In Suede",
+    "brandSlug": "rowan",
+    "brandName": "Rowan",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 42500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Rowan Satchel In Suede is crafted in leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Rowan collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Rowan",
+      "Style number: CV147"
+    ],
+    "dimensions": "36 (L) x 21 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cv147-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-suede-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/satchel-suede-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#5a3a28",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 207,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-09-08T00:00:00.000Z"
+  },
+  {
+    "id": "rowan-top-handle-22-cw148",
+    "slug": "rowan-top-handle-22",
+    "sku": "CW148 B4/CH",
+    "name": "Rowan Top Handle 22",
+    "brandSlug": "rowan",
+    "brandName": "Rowan",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Rowan Top Handle 22 is crafted in leather and finished in brass/chalk. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Rowan collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Chalk",
+      "Collection: Rowan",
+      "Style number: CW148"
+    ],
+    "dimensions": "41 (L) x 27 (H) x 11 (W) cm",
+    "variants": [
+      {
+        "id": "cw148-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-chalk-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/satchel-chalk-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.6,
+    "reviewCount": 111,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-03-06T00:00:00.000Z"
+  },
+  {
+    "id": "rowan-crossbody-cx149",
+    "slug": "rowan-crossbody",
+    "sku": "CX149 B4/SI",
+    "name": "Rowan Crossbody",
+    "brandSlug": "rowan",
+    "brandName": "Rowan",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 27500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Rowan Crossbody is crafted in leather and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Rowan collection.",
+    "details": [
+      "Material: Leather",
+      "Colour: Brass/Tan Rust",
+      "Collection: Rowan",
+      "Style number: CX149"
+    ],
+    "dimensions": "35 (L) x 26 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "cx149-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-sig-0.jpg"
+        ]
+      },
+      {
+        "id": "cx149-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/satchel-chalk-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/satchel-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 309,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "leather"
+    ],
+    "createdAt": "2026-11-09T00:00:00.000Z"
+  },
+  {
+    "id": "kisslock-frame-bag-in-signature-canvas-cy150",
+    "slug": "kisslock-frame-bag-in-signature-canvas",
+    "sku": "CY150 B4/SI",
+    "name": "Kisslock Frame Bag In Signature Canvas",
+    "brandSlug": "coach-originals",
+    "brandName": "Coach Originals",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Kisslock Frame Bag In Signature Canvas is crafted in signature canvas and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coach Originals collection.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Coach Originals",
+      "Style number: CY150"
+    ],
+    "dimensions": "25 (L) x 22 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cy150-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/frame-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/frame-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 172,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "signature canvas"
+    ],
+    "createdAt": "2026-04-04T00:00:00.000Z"
+  },
+  {
+    "id": "swinger-bag-20-in-signature-canvas-cz151",
+    "slug": "swinger-bag-20-in-signature-canvas",
+    "sku": "CZ151 B4/SI",
+    "name": "Swinger Bag 20 In Signature Canvas",
+    "brandSlug": "coach-originals",
+    "brandName": "Coach Originals",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 29500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Swinger Bag 20 In Signature Canvas is crafted in signature canvas and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coach Originals collection.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Coach Originals",
+      "Style number: CZ151"
+    ],
+    "dimensions": "18 (L) x 28 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "cz151-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 178,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "signature canvas"
+    ],
+    "createdAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+    "id": "coach-originals-shoulder-bag-in-signature-canvas-ca152",
+    "slug": "coach-originals-shoulder-bag-in-signature-canvas",
+    "sku": "CA152 B4/SI",
+    "name": "Coach Originals Shoulder Bag In Signature Canvas",
+    "brandSlug": "coach-originals",
+    "brandName": "Coach Originals",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Coach Originals Shoulder Bag In Signature Canvas is crafted in signature canvas and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coach Originals collection.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Coach Originals",
+      "Style number: CA152"
+    ],
+    "dimensions": "34 (L) x 16 (H) x 12 (W) cm",
+    "variants": [
+      {
+        "id": "ca152-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/frame-sig-0.jpg"
+        ]
+      },
+      {
+        "id": "ca152-brass-brown-black",
+        "colorName": "Brass/Brown Black",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tabby-chain-sig-0.jpg",
+          "/images/products/tabby-chain-sig-1.jpg",
+          "/images/products/tabby-chain-sig-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/frame-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "shoulder",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 14,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "signature canvas"
+    ],
+    "createdAt": "2026-05-02T00:00:00.000Z"
+  },
+  {
+    "id": "coach-originals-pocket-crossbody-in-signature-canvas-cb153",
+    "slug": "coach-originals-pocket-crossbody-in-signature-canvas",
+    "sku": "CB153 B4/SI",
+    "name": "Coach Originals Pocket Crossbody In Signature Canvas",
+    "brandSlug": "coach-originals",
+    "brandName": "Coach Originals",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 27500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Coach Originals Pocket Crossbody In Signature Canvas is crafted in signature canvas and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coach Originals collection.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Coach Originals",
+      "Style number: CB153"
+    ],
+    "dimensions": "23 (L) x 14 (H) x 9 (W) cm",
+    "variants": [
+      {
+        "id": "cb153-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 275,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "signature canvas"
+    ],
+    "createdAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "coach-originals-camera-bag-in-signature-canvas-cc154",
+    "slug": "coach-originals-camera-bag-in-signature-canvas",
+    "sku": "CC154 B4/SI",
+    "name": "Coach Originals Camera Bag In Signature Canvas",
+    "brandSlug": "coach-originals",
+    "brandName": "Coach Originals",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 29500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Coach Originals Camera Bag In Signature Canvas is crafted in signature canvas and finished in brass/tan rust. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coach Originals collection.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Coach Originals",
+      "Style number: CC154"
+    ],
+    "dimensions": "35 (L) x 29 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cc154-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.6,
+    "reviewCount": 72,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "signature canvas"
+    ],
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "coachtopia-loop-hobo-in-checkerboard-cd155",
+    "slug": "coachtopia-loop-hobo-in-checkerboard",
+    "sku": "CD155 B4/CH",
+    "name": "Coachtopia Loop Hobo In Checkerboard",
+    "brandSlug": "coachtopia",
+    "brandName": "Coachtopia",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 32500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Recycled Leather",
+    "description": "The Coachtopia Loop Hobo In Checkerboard is crafted in recycled leather and finished in brass/chalk. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coachtopia collection.",
+    "details": [
+      "Material: Recycled Leather",
+      "Colour: Brass/Chalk",
+      "Collection: Coachtopia",
+      "Style number: CD155"
+    ],
+    "dimensions": "25 (L) x 28 (H) x 10 (W) cm",
+    "variants": [
+      {
+        "id": "cd155-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-check-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hobo-check-0.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 13,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "recycled leather"
+    ],
+    "createdAt": "2026-03-10T00:00:00.000Z"
+  },
+  {
+    "id": "coachtopia-loop-shoulder-bag-ce156",
+    "slug": "coachtopia-loop-shoulder-bag",
+    "sku": "CE156 B4/CH",
+    "name": "Coachtopia Loop Shoulder Bag",
+    "brandSlug": "coachtopia",
+    "brandName": "Coachtopia",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 23500,
+    "compareAtPrice": 29500,
+    "currency": "GBP",
+    "material": "Recycled Leather",
+    "description": "The Coachtopia Loop Shoulder Bag is crafted in recycled leather and finished in brass/chalk. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coachtopia collection.",
+    "details": [
+      "Material: Recycled Leather",
+      "Colour: Brass/Chalk",
+      "Collection: Coachtopia",
+      "Style number: CE156"
+    ],
+    "dimensions": "23 (L) x 15 (H) x 5 (W) cm",
+    "variants": [
+      {
+        "id": "ce156-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-check-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hobo-check-0.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 104,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "recycled leather"
+    ],
+    "createdAt": "2026-06-11T00:00:00.000Z"
+  },
+  {
+    "id": "coachtopia-shearling-bucket-bag-cf157",
+    "slug": "coachtopia-shearling-bucket-bag",
+    "sku": "CF157 B4/TA",
+    "name": "Coachtopia Shearling Bucket Bag",
+    "brandSlug": "coachtopia",
+    "brandName": "Coachtopia",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 33000,
+    "compareAtPrice": 39500,
+    "currency": "GBP",
+    "material": "Recycled Leather",
+    "description": "The Coachtopia Shearling Bucket Bag is crafted in recycled leather and finished in brass/taupe. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coachtopia collection.",
+    "details": [
+      "Material: Recycled Leather",
+      "Colour: Brass/Taupe",
+      "Collection: Coachtopia",
+      "Style number: CF157"
+    ],
+    "dimensions": "42 (L) x 16 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cf157-brass-taupe",
+        "colorName": "Brass/Taupe",
+        "colorHex": "#c9a77c",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/bucket-shearling-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/bucket-shearling-0.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#c9a77c",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 414,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "bag",
+      "recycled leather"
+    ],
+    "createdAt": "2026-11-04T00:00:00.000Z"
+  },
+  {
+    "id": "coachtopia-loop-tote-cg158",
+    "slug": "coachtopia-loop-tote",
+    "sku": "CG158 B4/TA",
+    "name": "Coachtopia Loop Tote",
+    "brandSlug": "coachtopia",
+    "brandName": "Coachtopia",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Recycled Leather",
+    "description": "The Coachtopia Loop Tote is crafted in recycled leather and finished in brass/taupe. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Coachtopia collection.",
+    "details": [
+      "Material: Recycled Leather",
+      "Colour: Brass/Taupe",
+      "Collection: Coachtopia",
+      "Style number: CG158"
+    ],
+    "dimensions": "33 (L) x 13 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cg158-brass-taupe",
+        "colorName": "Brass/Taupe",
+        "colorHex": "#c9a77c",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/bucket-shearling-0.jpg"
+        ]
+      },
+      {
+        "id": "cg158-brass-chalk",
+        "colorName": "Brass/Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hobo-check-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/bucket-shearling-0.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#c9a77c",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.4,
+    "reviewCount": 269,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "recycled leather"
+    ],
+    "createdAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+    "id": "cargo-tote-42-ch159",
+    "slug": "cargo-tote-42",
+    "sku": "CH159 B4/BL",
+    "name": "Cargo Tote 42",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Cargo Tote 42 is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Signature",
+      "Style number: CH159"
+    ],
+    "dimensions": "41 (L) x 24 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "ch159-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-black-0.jpg"
+        ]
+      },
+      {
+        "id": "ch159-brass-taupe",
+        "colorName": "Brass/Taupe",
+        "colorHex": "#8f8174",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-taupe-0.jpg",
+          "/images/products/tote-taupe-1.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tote-black-0.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 210,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-09-27T00:00:00.000Z"
+  },
+  {
+    "id": "cargo-tote-31-ci160",
+    "slug": "cargo-tote-31",
+    "sku": "CI160 B4/TA",
+    "name": "Cargo Tote 31",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Cargo Tote 31 is crafted in pebble leather and finished in brass/taupe. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Taupe",
+      "Collection: Signature",
+      "Style number: CI160"
+    ],
+    "dimensions": "33 (L) x 21 (H) x 9 (W) cm",
+    "variants": [
+      {
+        "id": "ci160-brass-taupe",
+        "colorName": "Brass/Taupe",
+        "colorHex": "#8f8174",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-taupe-0.jpg",
+          "/images/products/tote-taupe-1.jpg"
+        ]
+      },
+      {
+        "id": "ci160-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-black-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tote-taupe-0.jpg",
+      "/images/products/tote-taupe-1.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#8f8174",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 103,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals",
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+    "id": "cargo-tote-in-taupe-cj161",
+    "slug": "cargo-tote-in-taupe",
+    "sku": "CJ161 B4/TA",
+    "name": "Cargo Tote In Taupe",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Cargo Tote In Taupe is crafted in pebble leather and finished in brass/taupe. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Taupe",
+      "Collection: Signature",
+      "Style number: CJ161"
+    ],
+    "dimensions": "22 (L) x 28 (H) x 6 (W) cm",
+    "variants": [
+      {
+        "id": "cj161-brass-taupe",
+        "colorName": "Brass/Taupe",
+        "colorHex": "#8f8174",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-taupe-0.jpg",
+          "/images/products/tote-taupe-1.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tote-taupe-0.jpg",
+      "/images/products/tote-taupe-1.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#8f8174",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.6,
+    "reviewCount": 44,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-08-17T00:00:00.000Z"
+  },
+  {
+    "id": "lana-shoulder-bag-23-in-suede-ck162",
+    "slug": "lana-shoulder-bag-23-in-suede",
+    "sku": "CK162 B4/SA",
+    "name": "Lana Shoulder Bag 23 In Suede",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 37500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Lana Shoulder Bag 23 In Suede is crafted in pebble leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Signature",
+      "Style number: CK162"
+    ],
+    "dimensions": "29 (L) x 17 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "ck162-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-suede-0.jpg",
+          "/images/products/shoulder-suede-1.jpg",
+          "/images/products/shoulder-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/shoulder-suede-0.jpg",
+      "/images/products/shoulder-suede-1.jpg",
+      "/images/products/shoulder-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 119,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-08-15T00:00:00.000Z"
+  },
+  {
+    "id": "lana-shoulder-bag-23-cl163",
+    "slug": "lana-shoulder-bag-23",
+    "sku": "CL163 B4/BL",
+    "name": "Lana Shoulder Bag 23",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-bags",
+    "categoryPath": [
+      "Women",
+      "Shoulder Bags"
+    ],
+    "price": 29500,
+    "compareAtPrice": 35000,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Lana Shoulder Bag 23 is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Signature",
+      "Style number: CL163"
+    ],
+    "dimensions": "34 (L) x 15 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "cl163-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/shoulder-black-0.jpg",
+          "/images/products/shoulder-black-1.jpg",
+          "/images/products/shoulder-black-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/shoulder-black-0.jpg",
+      "/images/products/shoulder-black-1.jpg",
+      "/images/products/shoulder-black-2.jpg"
+    ],
+    "art": {
+      "shape": "tote",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 3,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-09-06T00:00:00.000Z"
+  },
+  {
+    "id": "bandit-crossbody-in-suede-cm164",
+    "slug": "bandit-crossbody-in-suede",
+    "sku": "CM164 B4/SA",
+    "name": "Bandit Crossbody In Suede",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 32500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Suede",
+    "description": "The Bandit Crossbody In Suede is crafted in suede and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Suede",
+      "Colour: Brass/Saddle",
+      "Collection: Signature",
+      "Style number: CM164"
+    ],
+    "dimensions": "39 (L) x 23 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "cm164-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-suede-0.jpg",
+          "/images/products/xbody-suede-1.jpg",
+          "/images/products/xbody-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-suede-0.jpg",
+      "/images/products/xbody-suede-1.jpg",
+      "/images/products/xbody-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 349,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "suede"
+    ],
+    "createdAt": "2026-03-18T00:00:00.000Z"
+  },
+  {
+    "id": "bandit-crossbody-22-cn165",
+    "slug": "bandit-crossbody-22",
+    "sku": "CN165 B4/SA",
+    "name": "Bandit Crossbody 22",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-crossbody",
+    "categoryPath": [
+      "Women",
+      "Crossbody Bags"
+    ],
+    "price": 29500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Suede",
+    "description": "The Bandit Crossbody 22 is crafted in suede and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Signature collection.",
+    "details": [
+      "Material: Suede",
+      "Colour: Brass/Saddle",
+      "Collection: Signature",
+      "Style number: CN165"
+    ],
+    "dimensions": "22 (L) x 23 (H) x 13 (W) cm",
+    "variants": [
+      {
+        "id": "cn165-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-suede-0.jpg",
+          "/images/products/xbody-suede-1.jpg",
+          "/images/products/xbody-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-suede-0.jpg",
+      "/images/products/xbody-suede-1.jpg",
+      "/images/products/xbody-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "crossbody",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 228,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "suede"
+    ],
+    "createdAt": "2026-02-19T00:00:00.000Z"
+  },
+  {
+    "id": "charter-backpack-co166",
+    "slug": "charter-backpack",
+    "sku": "CO166 B4/BL",
+    "name": "Charter Backpack",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 40000,
+    "compareAtPrice": 55000,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter Backpack is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Charter",
+      "Style number: CO166"
+    ],
+    "dimensions": "25 (L) x 14 (H) x 15 (W) cm",
+    "variants": [
+      {
+        "id": "co166-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/backpack-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/backpack-0.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 40,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+    "id": "charter-backpack-24-cp167",
+    "slug": "charter-backpack-24",
+    "sku": "CP167 B4/BL",
+    "name": "Charter Backpack 24",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 49500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter Backpack 24 is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Charter",
+      "Style number: CP167"
+    ],
+    "dimensions": "30 (L) x 28 (H) x 10 (W) cm",
+    "variants": [
+      {
+        "id": "cp167-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/backpack-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/backpack-0.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 400,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-06-02T00:00:00.000Z"
+  },
+  {
+    "id": "charter-slim-backpack-cq168",
+    "slug": "charter-slim-backpack",
+    "sku": "CQ168 B4/BL",
+    "name": "Charter Slim Backpack",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter Slim Backpack is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Charter",
+      "Style number: CQ168"
+    ],
+    "dimensions": "20 (L) x 21 (H) x 14 (W) cm",
+    "variants": [
+      {
+        "id": "cq168-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/backpack-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/backpack-0.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 331,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-05-17T00:00:00.000Z"
+  },
+  {
+    "id": "charter-tote-40-cr169",
+    "slug": "charter-tote-40",
+    "sku": "CR169 B4/BL",
+    "name": "Charter Tote 40",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 49500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter Tote 40 is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Charter",
+      "Style number: CR169"
+    ],
+    "dimensions": "19 (L) x 30 (H) x 8 (W) cm",
+    "variants": [
+      {
+        "id": "cr169-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-black-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tote-black-0.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 264,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": "charter-north-south-tote-cs170",
+    "slug": "charter-north-south-tote",
+    "sku": "CS170 B4/BL",
+    "name": "Charter North South Tote",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter North South Tote is crafted in pebble leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Black",
+      "Collection: Charter",
+      "Style number: CS170"
+    ],
+    "dimensions": "28 (L) x 18 (H) x 8 (W) cm",
+    "variants": [
+      {
+        "id": "cs170-brass-black",
+        "colorName": "Brass/Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tote-black-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tote-black-0.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 328,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-03-24T00:00:00.000Z"
+  },
+  {
+    "id": "charter-crossbody-in-suede-ct171",
+    "slug": "charter-crossbody-in-suede",
+    "sku": "CT171 B4/SA",
+    "name": "Charter Crossbody In Suede",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 27500,
+    "compareAtPrice": 35000,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter Crossbody In Suede is crafted in pebble leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Charter",
+      "Style number: CT171"
+    ],
+    "dimensions": "39 (L) x 24 (H) x 8 (W) cm",
+    "variants": [
+      {
+        "id": "ct171-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-suede-0.jpg",
+          "/images/products/xbody-suede-1.jpg",
+          "/images/products/xbody-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-suede-0.jpg",
+      "/images/products/xbody-suede-1.jpg",
+      "/images/products/xbody-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 225,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "id": "charter-sling-bag-cu172",
+    "slug": "charter-sling-bag",
+    "sku": "CU172 B4/SA",
+    "name": "Charter Sling Bag",
+    "brandSlug": "charter",
+    "brandName": "Charter",
+    "categorySlug": "men-bags",
+    "categoryPath": [
+      "Men's",
+      "Bags"
+    ],
+    "price": 32500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Pebble Leather",
+    "description": "The Charter Sling Bag is crafted in pebble leather and finished in brass/saddle. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Charter collection.",
+    "details": [
+      "Material: Pebble Leather",
+      "Colour: Brass/Saddle",
+      "Collection: Charter",
+      "Style number: CU172"
+    ],
+    "dimensions": "35 (L) x 12 (H) x 9 (W) cm",
+    "variants": [
+      {
+        "id": "cu172-brass-saddle",
+        "colorName": "Brass/Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/xbody-suede-0.jpg",
+          "/images/products/xbody-suede-1.jpg",
+          "/images/products/xbody-suede-2.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/xbody-suede-0.jpg",
+      "/images/products/xbody-suede-1.jpg",
+      "/images/products/xbody-suede-2.jpg"
+    ],
+    "art": {
+      "shape": "backpack",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 231,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "bag",
+      "pebble leather"
+    ],
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "long-zip-around-wallet-in-signature-canvas-cv173",
+    "slug": "long-zip-around-wallet-in-signature-canvas",
+    "sku": "CV173 B4/SI",
+    "name": "Long Zip Around Wallet In Signature Canvas",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-wallets",
+    "categoryPath": [
+      "Women",
+      "Wallets & Wristlets"
+    ],
+    "price": 17500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Long Zip Around Wallet In Signature Canvas keeps cards, cash and coins organised in signature canvas with signature COACH hardware.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Signature",
+      "Style number: CV173"
+    ],
+    "dimensions": "19 (L) x 10 (H) x 2.5 (W) cm",
+    "variants": [
+      {
+        "id": "cv173-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/wallet-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/wallet-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "wallet",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 357,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "wallet",
+      "signature canvas"
+    ],
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "medium-corner-zip-wallet-in-signature-canvas-cw174",
+    "slug": "medium-corner-zip-wallet-in-signature-canvas",
+    "sku": "CW174 B4/SI",
+    "name": "Medium Corner Zip Wallet In Signature Canvas",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-wallets",
+    "categoryPath": [
+      "Women",
+      "Wallets & Wristlets"
+    ],
+    "price": 12500,
+    "compareAtPrice": 15000,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Medium Corner Zip Wallet In Signature Canvas keeps cards, cash and coins organised in signature canvas with signature COACH hardware.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Signature",
+      "Style number: CW174"
+    ],
+    "dimensions": "19 (L) x 10 (H) x 2.5 (W) cm",
+    "variants": [
+      {
+        "id": "cw174-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/wallet-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/wallet-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "wallet",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 120,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "gift-shop",
+      "new-arrivals"
+    ],
+    "tags": [
+      "wallet",
+      "signature canvas"
+    ],
+    "createdAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "snap-wallet-in-signature-canvas-cx175",
+    "slug": "snap-wallet-in-signature-canvas",
+    "sku": "CX175 B4/SI",
+    "name": "Snap Wallet In Signature Canvas",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "gifts-under-150",
+    "categoryPath": [
+      "Gifts",
+      "Gifts Under £150"
+    ],
+    "price": 12500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Snap Wallet In Signature Canvas keeps cards, cash and coins organised in signature canvas with signature COACH hardware.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Signature",
+      "Style number: CX175"
+    ],
+    "dimensions": "19 (L) x 10 (H) x 2.5 (W) cm",
+    "variants": [
+      {
+        "id": "cx175-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/wallet-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/wallet-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "wallet",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 350,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "wallet",
+      "signature canvas"
+    ],
+    "createdAt": "2026-07-09T00:00:00.000Z"
+  },
+  {
+    "id": "card-case-in-signature-canvas-cy176",
+    "slug": "card-case-in-signature-canvas",
+    "sku": "CY176 B4/SI",
+    "name": "Card Case In Signature Canvas",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-wallets",
+    "categoryPath": [
+      "Women",
+      "Wallets & Wristlets"
+    ],
+    "price": 8500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Card Case In Signature Canvas keeps cards, cash and coins organised in signature canvas with signature COACH hardware.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Signature",
+      "Style number: CY176"
+    ],
+    "dimensions": "19 (L) x 10 (H) x 2.5 (W) cm",
+    "variants": [
+      {
+        "id": "cy176-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/wallet-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/wallet-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "wallet",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 3.5,
+    "reviewCount": 345,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "wallet",
+      "signature canvas"
+    ],
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "ellie-suede-bootie-cz177",
+    "slug": "ellie-suede-bootie",
+    "sku": "CZ177 B4/SA",
+    "name": "Ellie Suede Bootie",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-shoes",
+    "categoryPath": [
+      "Women",
+      "Shoes"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Ellie Suede Bootie is made in leather with a cushioned insole for all-day comfort.",
+    "details": [
+      "Material: Leather",
+      "Colour: Saddle",
+      "Collection: Signature",
+      "Style number: CZ177"
+    ],
+    "dimensions": "UK sizes 3–9",
+    "variants": [
+      {
+        "id": "cz177-saddle",
+        "colorName": "Saddle",
+        "colorHex": "#8b5a2b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/boot-suede-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/boot-suede-0.jpg"
+    ],
+    "art": {
+      "shape": "shoe",
+      "color": "#8b5a2b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 235,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "shoe",
+      "leather"
+    ],
+    "createdAt": "2026-08-01T00:00:00.000Z"
+  },
+  {
+    "id": "nyla-fisherman-sandal-ca178",
+    "slug": "nyla-fisherman-sandal",
+    "sku": "CA178 B4/BL",
+    "name": "Nyla Fisherman Sandal",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-shoes",
+    "categoryPath": [
+      "Women",
+      "Shoes"
+    ],
+    "price": 13000,
+    "compareAtPrice": 17500,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Nyla Fisherman Sandal is made in leather with a cushioned insole for all-day comfort.",
+    "details": [
+      "Material: Leather",
+      "Colour: Black",
+      "Collection: Signature",
+      "Style number: CA178"
+    ],
+    "dimensions": "UK sizes 3–9",
+    "variants": [
+      {
+        "id": "ca178-black",
+        "colorName": "Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/sandal-0.jpg",
+          "/images/products/sandal-1.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/sandal-0.jpg",
+      "/images/products/sandal-1.jpg"
+    ],
+    "art": {
+      "shape": "shoe",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 246,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "gift-shop"
+    ],
+    "tags": [
+      "shoe",
+      "leather"
+    ],
+    "createdAt": "2026-04-22T00:00:00.000Z"
+  },
+  {
+    "id": "strappy-leather-sandal-cb179",
+    "slug": "strappy-leather-sandal",
+    "sku": "CB179 B4/BL",
+    "name": "Strappy Leather Sandal",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-shoes",
+    "categoryPath": [
+      "Women",
+      "Shoes"
+    ],
+    "price": 15000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Strappy Leather Sandal is made in leather with a cushioned insole for all-day comfort.",
+    "details": [
+      "Material: Leather",
+      "Colour: Black",
+      "Collection: Signature",
+      "Style number: CB179"
+    ],
+    "dimensions": "UK sizes 3–9",
+    "variants": [
+      {
+        "id": "cb179-black",
+        "colorName": "Black",
+        "colorHex": "#1b1b1b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/sandal-0.jpg",
+          "/images/products/sandal-1.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/sandal-0.jpg",
+      "/images/products/sandal-1.jpg"
+    ],
+    "art": {
+      "shape": "shoe",
+      "color": "#1b1b1b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.4,
+    "reviewCount": 228,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "shoe",
+      "leather"
+    ],
+    "createdAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+    "id": "clip-court-sneaker-cc180",
+    "slug": "clip-court-sneaker",
+    "sku": "CC180 B4/CH",
+    "name": "Clip Court Sneaker",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-shoes",
+    "categoryPath": [
+      "Women",
+      "Shoes"
+    ],
+    "price": 17500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Clip Court Sneaker is made in leather with a cushioned insole for all-day comfort.",
+    "details": [
+      "Material: Leather",
+      "Colour: Chalk",
+      "Collection: Signature",
+      "Style number: CC180"
+    ],
+    "dimensions": "UK sizes 3–9",
+    "variants": [
+      {
+        "id": "cc180-chalk",
+        "colorName": "Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/sneaker-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/sneaker-0.jpg"
+    ],
+    "art": {
+      "shape": "shoe",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.4,
+    "reviewCount": 24,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "shoe",
+      "leather"
+    ],
+    "createdAt": "2026-10-19T00:00:00.000Z"
+  },
+  {
+    "id": "lowline-low-top-sneaker-cd181",
+    "slug": "lowline-low-top-sneaker",
+    "sku": "CD181 B4/CH",
+    "name": "Lowline Low Top Sneaker",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "men-shoes",
+    "categoryPath": [
+      "Men's",
+      "Shoes"
+    ],
+    "price": 19500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The Lowline Low Top Sneaker is made in leather with a cushioned insole for all-day comfort.",
+    "details": [
+      "Material: Leather",
+      "Colour: Chalk",
+      "Collection: Signature",
+      "Style number: CD181"
+    ],
+    "dimensions": "UK sizes 3–9",
+    "variants": [
+      {
+        "id": "cd181-chalk",
+        "colorName": "Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/sneaker-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/sneaker-0.jpg"
+    ],
+    "art": {
+      "shape": "shoe",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 158,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "shoe",
+      "leather"
+    ],
+    "createdAt": "2026-03-11T00:00:00.000Z"
+  },
+  {
+    "id": "high-line-sneaker-ce182",
+    "slug": "high-line-sneaker",
+    "sku": "CE182 B4/CH",
+    "name": "High Line Sneaker",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "men-shoes",
+    "categoryPath": [
+      "Men's",
+      "Shoes"
+    ],
+    "price": 17500,
+    "compareAtPrice": 22500,
+    "currency": "GBP",
+    "material": "Leather",
+    "description": "The High Line Sneaker is made in leather with a cushioned insole for all-day comfort.",
+    "details": [
+      "Material: Leather",
+      "Colour: Chalk",
+      "Collection: Signature",
+      "Style number: CE182"
+    ],
+    "dimensions": "UK sizes 3–9",
+    "variants": [
+      {
+        "id": "ce182-chalk",
+        "colorName": "Chalk",
+        "colorHex": "#ece6da",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/sneaker-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/sneaker-0.jpg"
+    ],
+    "art": {
+      "shape": "shoe",
+      "color": "#ece6da",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 249,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "shoe",
+      "leather"
+    ],
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "denim-shirt-dress-cf183",
+    "slug": "denim-shirt-dress",
+    "sku": "CF183 B4/DE",
+    "name": "Denim Shirt Dress",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-clothing",
+    "categoryPath": [
+      "Women",
+      "Ready-to-Wear"
+    ],
+    "price": 32500,
+    "compareAtPrice": 39500,
+    "currency": "GBP",
+    "material": "Organic Cotton Denim",
+    "description": "The Denim Shirt Dress is cut from organic cotton denim with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Organic Cotton Denim",
+      "Colour: Denim",
+      "Collection: Signature",
+      "Style number: CF183"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "cf183-denim",
+        "colorName": "Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/dress-denim-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/dress-denim-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#3d5a80",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 317,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale"
+    ],
+    "tags": [
+      "clothing",
+      "organic cotton denim"
+    ],
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "essential-graphic-t-shirt-cg184",
+    "slug": "essential-graphic-t-shirt",
+    "sku": "CG184 B4/SA",
+    "name": "Essential Graphic T-Shirt",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-clothing",
+    "categoryPath": [
+      "Women",
+      "Ready-to-Wear"
+    ],
+    "price": 10500,
+    "compareAtPrice": 12500,
+    "currency": "GBP",
+    "material": "Organic Cotton Denim",
+    "description": "The Essential Graphic T-Shirt is cut from organic cotton denim with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Organic Cotton Denim",
+      "Colour: Saddle",
+      "Collection: Signature",
+      "Style number: CG184"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "cg184-saddle",
+        "colorName": "Saddle",
+        "colorHex": "#7a4f33",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/tee-brown-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/tee-brown-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#7a4f33",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.7,
+    "reviewCount": 161,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "gift-shop"
+    ],
+    "tags": [
+      "clothing",
+      "organic cotton denim"
+    ],
+    "createdAt": "2026-07-07T00:00:00.000Z"
+  },
+  {
+    "id": "denim-jacket-with-corduroy-collar-ch185",
+    "slug": "denim-jacket-with-corduroy-collar",
+    "sku": "CH185 B4/DE",
+    "name": "Denim Jacket With Corduroy Collar",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-clothing",
+    "categoryPath": [
+      "Women",
+      "Ready-to-Wear"
+    ],
+    "price": 45000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Organic Cotton Denim",
+    "description": "The Denim Jacket With Corduroy Collar is cut from organic cotton denim with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Organic Cotton Denim",
+      "Colour: Denim",
+      "Collection: Signature",
+      "Style number: CH185"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "ch185-denim",
+        "colorName": "Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jacket-denim-w-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jacket-denim-w-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#3d5a80",
+      "accent": "#c9a14a"
+    },
+    "rating": 3.3,
+    "reviewCount": 17,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "clothing",
+      "organic cotton denim"
+    ],
+    "createdAt": "2026-04-28T00:00:00.000Z"
+  },
+  {
+    "id": "denim-trucker-jacket-ci186",
+    "slug": "denim-trucker-jacket",
+    "sku": "CI186 B4/DE",
+    "name": "Denim Trucker Jacket",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-clothing",
+    "categoryPath": [
+      "Women",
+      "Ready-to-Wear"
+    ],
+    "price": 39500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Organic Cotton Denim",
+    "description": "The Denim Trucker Jacket is cut from organic cotton denim with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Organic Cotton Denim",
+      "Colour: Denim",
+      "Collection: Signature",
+      "Style number: CI186"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "ci186-denim",
+        "colorName": "Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jacket-denim-w2-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jacket-denim-w2-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#3d5a80",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 270,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "clothing",
+      "organic cotton denim"
+    ],
+    "createdAt": "2026-08-04T00:00:00.000Z"
+  },
+  {
+    "id": "leather-hooded-jacket-cj187",
+    "slug": "leather-hooded-jacket",
+    "sku": "CJ187 B4/SA",
+    "name": "Leather Hooded Jacket",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-clothing",
+    "categoryPath": [
+      "Women",
+      "Ready-to-Wear"
+    ],
+    "price": 99500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Organic Cotton Denim",
+    "description": "The Leather Hooded Jacket is cut from organic cotton denim with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Organic Cotton Denim",
+      "Colour: Saddle",
+      "Collection: Signature",
+      "Style number: CJ187"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "cj187-saddle",
+        "colorName": "Saddle",
+        "colorHex": "#5a3a28",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jacket-leather-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jacket-leather-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#5a3a28",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 62,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "clothing",
+      "organic cotton denim"
+    ],
+    "createdAt": "2026-06-09T00:00:00.000Z"
+  },
+  {
+    "id": "denim-jacket-ck188",
+    "slug": "denim-jacket",
+    "sku": "CK188 B4/DE",
+    "name": "Denim Jacket",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "men-clothing",
+    "categoryPath": [
+      "Men's",
+      "Ready-to-Wear"
+    ],
+    "price": 42500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Cotton",
+    "description": "The Denim Jacket is cut from cotton with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Cotton",
+      "Colour: Denim",
+      "Collection: Signature",
+      "Style number: CK188"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "ck188-denim",
+        "colorName": "Denim",
+        "colorHex": "#3d5a80",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jacket-denim-m-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jacket-denim-m-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#3d5a80",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 276,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [],
+    "tags": [
+      "clothing",
+      "cotton"
+    ],
+    "createdAt": "2026-07-19T00:00:00.000Z"
+  },
+  {
+    "id": "suede-shirt-jacket-cl189",
+    "slug": "suede-shirt-jacket",
+    "sku": "CL189 B4/SA",
+    "name": "Suede Shirt Jacket",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "men-clothing",
+    "categoryPath": [
+      "Men's",
+      "Ready-to-Wear"
+    ],
+    "price": 89500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Cotton",
+    "description": "The Suede Shirt Jacket is cut from cotton with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Cotton",
+      "Colour: Saddle",
+      "Collection: Signature",
+      "Style number: CL189"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "cl189-saddle",
+        "colorName": "Saddle",
+        "colorHex": "#6b4630",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jacket-suede-m-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jacket-suede-m-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#6b4630",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 181,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "new-arrivals"
+    ],
+    "tags": [
+      "clothing",
+      "cotton"
+    ],
+    "createdAt": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "quilted-liner-jacket-cm190",
+    "slug": "quilted-liner-jacket",
+    "sku": "CM190 B4/FO",
+    "name": "Quilted Liner Jacket",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "men-clothing",
+    "categoryPath": [
+      "Men's",
+      "Ready-to-Wear"
+    ],
+    "price": 35000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Cotton",
+    "description": "The Quilted Liner Jacket is cut from cotton with COACH detailing for an easy, modern fit.",
+    "details": [
+      "Material: Cotton",
+      "Colour: Forest",
+      "Collection: Signature",
+      "Style number: CM190"
+    ],
+    "dimensions": "Sizes XS–XL",
+    "variants": [
+      {
+        "id": "cm190-forest",
+        "colorName": "Forest",
+        "colorHex": "#4f5a2e",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/jacket-quilt-m-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/jacket-quilt-m-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#4f5a2e",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 349,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "members-week"
+    ],
+    "tags": [
+      "clothing",
+      "cotton"
+    ],
+    "createdAt": "2026-07-04T00:00:00.000Z"
+  },
+  {
+    "id": "moon-and-star-bag-charm-cn191",
+    "slug": "moon-and-star-bag-charm",
+    "sku": "CN191 B4/GO",
+    "name": "Moon And Star Bag Charm",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "gifts-under-150",
+    "categoryPath": [
+      "Gifts",
+      "Gifts Under £150"
+    ],
+    "price": 8500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Metal & Enamel",
+    "description": "The Moon And Star Bag Charm adds a playful finishing touch to your bag or outfit.",
+    "details": [
+      "Material: Metal & Enamel",
+      "Colour: Gold",
+      "Collection: Signature",
+      "Style number: CN191"
+    ],
+    "dimensions": "One size",
+    "variants": [
+      {
+        "id": "cn191-gold",
+        "colorName": "Gold",
+        "colorHex": "#c9a14a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/charm-moon-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/charm-moon-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#c9a14a",
+      "accent": "#c9a14a"
+    },
+    "rating": 5,
+    "reviewCount": 262,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "accessory",
+      "metal & enamel"
+    ],
+    "createdAt": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "id": "celestial-bag-charm-co192",
+    "slug": "celestial-bag-charm",
+    "sku": "CO192 B4/GO",
+    "name": "Celestial Bag Charm",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-accessories",
+    "categoryPath": [
+      "Women",
+      "Accessories"
+    ],
+    "price": 7500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Metal & Enamel",
+    "description": "The Celestial Bag Charm adds a playful finishing touch to your bag or outfit.",
+    "details": [
+      "Material: Metal & Enamel",
+      "Colour: Gold",
+      "Collection: Signature",
+      "Style number: CO192"
+    ],
+    "dimensions": "One size",
+    "variants": [
+      {
+        "id": "co192-gold",
+        "colorName": "Gold",
+        "colorHex": "#c9a14a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/charm-moon-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/charm-moon-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#c9a14a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 234,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop",
+      "new-arrivals"
+    ],
+    "tags": [
+      "accessory",
+      "metal & enamel"
+    ],
+    "createdAt": "2026-07-22T00:00:00.000Z"
+  },
+  {
+    "id": "knit-hood-cp193",
+    "slug": "knit-hood",
+    "sku": "CP193 B4/RE",
+    "name": "Knit Hood",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "gifts-under-150",
+    "categoryPath": [
+      "Gifts",
+      "Gifts Under £150"
+    ],
+    "price": 12000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Metal & Enamel",
+    "description": "The Knit Hood adds a playful finishing touch to your bag or outfit.",
+    "details": [
+      "Material: Metal & Enamel",
+      "Colour: Red",
+      "Collection: Signature",
+      "Style number: CP193"
+    ],
+    "dimensions": "One size",
+    "variants": [
+      {
+        "id": "cp193-red",
+        "colorName": "Red",
+        "colorHex": "#b3121d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hood-red-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hood-red-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#b3121d",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 325,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "accessory",
+      "metal & enamel"
+    ],
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "bow-knit-balaclava-cq194",
+    "slug": "bow-knit-balaclava",
+    "sku": "CQ194 B4/RE",
+    "name": "Bow Knit Balaclava",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-accessories",
+    "categoryPath": [
+      "Women",
+      "Accessories"
+    ],
+    "price": 8000,
+    "compareAtPrice": 11000,
+    "currency": "GBP",
+    "material": "Metal & Enamel",
+    "description": "The Bow Knit Balaclava adds a playful finishing touch to your bag or outfit.",
+    "details": [
+      "Material: Metal & Enamel",
+      "Colour: Red",
+      "Collection: Signature",
+      "Style number: CQ194"
+    ],
+    "dimensions": "One size",
+    "variants": [
+      {
+        "id": "cq194-red",
+        "colorName": "Red",
+        "colorHex": "#b3121d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/hood-red-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/hood-red-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#b3121d",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.8,
+    "reviewCount": 407,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "gift-shop"
+    ],
+    "tags": [
+      "accessory",
+      "metal & enamel"
+    ],
+    "createdAt": "2026-04-02T00:00:00.000Z"
+  },
+  {
+    "id": "small-trifold-wallet-in-signature-canvas-cr195",
+    "slug": "small-trifold-wallet-in-signature-canvas",
+    "sku": "CR195 B4/SI",
+    "name": "Small Trifold Wallet In Signature Canvas",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "gifts-under-150",
+    "categoryPath": [
+      "Gifts",
+      "Gifts Under £150"
+    ],
+    "price": 9000,
+    "compareAtPrice": 11000,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Small Trifold Wallet In Signature Canvas keeps cards, cash and coins organised in signature canvas with signature COACH hardware.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Signature",
+      "Style number: CR195"
+    ],
+    "dimensions": "19 (L) x 10 (H) x 2.5 (W) cm",
+    "variants": [
+      {
+        "id": "cr195-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/wallet-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/wallet-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "wallet",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 258,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "winter-sale",
+      "gift-shop"
+    ],
+    "tags": [
+      "wallet",
+      "signature canvas"
+    ],
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "corner-zip-wristlet-in-signature-canvas-cs196",
+    "slug": "corner-zip-wristlet-in-signature-canvas",
+    "sku": "CS196 B4/SI",
+    "name": "Corner Zip Wristlet In Signature Canvas",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "women-wallets",
+    "categoryPath": [
+      "Women",
+      "Wallets & Wristlets"
+    ],
+    "price": 9500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Signature Canvas",
+    "description": "The Corner Zip Wristlet In Signature Canvas keeps cards, cash and coins organised in signature canvas with signature COACH hardware.",
+    "details": [
+      "Material: Signature Canvas",
+      "Colour: Brass/Tan Rust",
+      "Collection: Signature",
+      "Style number: CS196"
+    ],
+    "dimensions": "19 (L) x 10 (H) x 2.5 (W) cm",
+    "variants": [
+      {
+        "id": "cs196-brass-tan-rust",
+        "colorName": "Brass/Tan Rust",
+        "colorHex": "#b48a6a",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/wallet-sig-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/wallet-sig-0.jpg"
+    ],
+    "art": {
+      "shape": "wallet",
+      "color": "#b48a6a",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.4,
+    "reviewCount": 385,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "wallet",
+      "signature canvas"
+    ],
+    "createdAt": "2026-08-26T00:00:00.000Z"
+  },
+  {
+    "id": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "slug": "coach-blue-eau-de-toilette-60-ml",
+    "sku": "CT197 B4/BL",
+    "name": "Coach Blue Eau De Toilette 60 ml",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "fragrance",
+    "categoryPath": [
+      "Fragrance"
+    ],
+    "price": 5500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Fragrance",
+    "description": "Coach Blue Eau De Toilette 60 ml: a signature COACH scent with fresh top notes and a warm, woody base.",
+    "details": [
+      "Material: Fragrance",
+      "Colour: Blue",
+      "Collection: Signature",
+      "Style number: CT197"
+    ],
+    "dimensions": "60 ml",
+    "variants": [
+      {
+        "id": "ct197-blue",
+        "colorName": "Blue",
+        "colorHex": "#22446b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/fragrance-blue-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/fragrance-blue-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#22446b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 379,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop",
+      "members-week"
+    ],
+    "tags": [
+      "fragrance",
+      "fragrance"
+    ],
+    "createdAt": "2026-05-21T00:00:00.000Z"
+  },
+  {
+    "id": "coach-blue-eau-de-toilette-100-ml-cu198",
+    "slug": "coach-blue-eau-de-toilette-100-ml",
+    "sku": "CU198 B4/BL",
+    "name": "Coach Blue Eau De Toilette 100 ml",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "fragrance",
+    "categoryPath": [
+      "Fragrance"
+    ],
+    "price": 7500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Fragrance",
+    "description": "Coach Blue Eau De Toilette 100 ml: a signature COACH scent with fresh top notes and a warm, woody base.",
+    "details": [
+      "Material: Fragrance",
+      "Colour: Blue",
+      "Collection: Signature",
+      "Style number: CU198"
+    ],
+    "dimensions": "100 ml",
+    "variants": [
+      {
+        "id": "cu198-blue",
+        "colorName": "Blue",
+        "colorHex": "#22446b",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/fragrance-blue-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/fragrance-blue-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#22446b",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.2,
+    "reviewCount": 21,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop",
+      "members-week"
+    ],
+    "tags": [
+      "fragrance",
+      "fragrance"
+    ],
+    "createdAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "coach-floral-eau-de-parfum-50-ml-cv199",
+    "slug": "coach-floral-eau-de-parfum-50-ml",
+    "sku": "CV199 B4/BL",
+    "name": "Coach Floral Eau De Parfum 50 ml",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "fragrance",
+    "categoryPath": [
+      "Fragrance"
+    ],
+    "price": 7000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Fragrance",
+    "description": "Coach Floral Eau De Parfum 50 ml: a signature COACH scent with fresh top notes and a warm, woody base.",
+    "details": [
+      "Material: Fragrance",
+      "Colour: Blush",
+      "Collection: Signature",
+      "Style number: CV199"
+    ],
+    "dimensions": "50 ml",
+    "variants": [
+      {
+        "id": "cv199-blush",
+        "colorName": "Blush",
+        "colorHex": "#e3b7b0",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/fragrance-pink-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/fragrance-pink-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#e3b7b0",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.5,
+    "reviewCount": 62,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "fragrance",
+      "fragrance"
+    ],
+    "createdAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+    "id": "coach-floral-eau-de-parfum-90-ml-cw200",
+    "slug": "coach-floral-eau-de-parfum-90-ml",
+    "sku": "CW200 B4/BL",
+    "name": "Coach Floral Eau De Parfum 90 ml",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "fragrance",
+    "categoryPath": [
+      "Fragrance"
+    ],
+    "price": 9500,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Fragrance",
+    "description": "Coach Floral Eau De Parfum 90 ml: a signature COACH scent with fresh top notes and a warm, woody base.",
+    "details": [
+      "Material: Fragrance",
+      "Colour: Blush",
+      "Collection: Signature",
+      "Style number: CW200"
+    ],
+    "dimensions": "90 ml",
+    "variants": [
+      {
+        "id": "cw200-blush",
+        "colorName": "Blush",
+        "colorHex": "#e3b7b0",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/fragrance-pink-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/fragrance-pink-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#e3b7b0",
+      "accent": "#c9a14a"
+    },
+    "rating": 4.3,
+    "reviewCount": 31,
+    "isNew": true,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop",
+      "new-arrivals"
+    ],
+    "tags": [
+      "fragrance",
+      "fragrance"
+    ],
+    "createdAt": "2026-02-19T00:00:00.000Z"
+  },
+  {
+    "id": "coach-love-eau-de-parfum-50-ml-cx201",
+    "slug": "coach-love-eau-de-parfum-50-ml",
+    "sku": "CX201 B4/RE",
+    "name": "Coach Love Eau De Parfum 50 ml",
+    "brandSlug": "signature",
+    "brandName": "Signature",
+    "categorySlug": "fragrance",
+    "categoryPath": [
+      "Fragrance"
+    ],
+    "price": 7000,
+    "compareAtPrice": null,
+    "currency": "GBP",
+    "material": "Fragrance",
+    "description": "Coach Love Eau De Parfum 50 ml: a signature COACH scent with fresh top notes and a warm, woody base.",
+    "details": [
+      "Material: Fragrance",
+      "Colour: Red",
+      "Collection: Signature",
+      "Style number: CX201"
+    ],
+    "dimensions": "50 ml",
+    "variants": [
+      {
+        "id": "cx201-red",
+        "colorName": "Red",
+        "colorHex": "#b3121d",
+        "accentHex": "#c9a14a",
+        "inStock": true,
+        "images": [
+          "/images/products/fragrance-red-0.jpg"
+        ]
+      }
+    ],
+    "images": [
+      "/images/products/fragrance-red-0.jpg"
+    ],
+    "art": {
+      "shape": "mini",
+      "color": "#b3121d",
+      "accent": "#c9a14a"
+    },
+    "rating": 4,
+    "reviewCount": 146,
+    "isNew": false,
+    "isBestSeller": false,
+    "campaignSlugs": [
+      "gift-shop"
+    ],
+    "tags": [
+      "fragrance",
+      "fragrance"
+    ],
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  }
+]

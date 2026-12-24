@@ -1,0 +1,1173 @@
+{
+  "generatedAt": "2026-11-08T17:40:37.640Z",
+  "products": [
+    {
+      "id": "tabby-shoulder-bag-26-ch857",
+      "slug": "tabby-shoulder-bag-26",
+      "sku": "CH857 B4/BK",
+      "productCode": "CH857",
+      "name": "Tabby Shoulder Bag 26",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 47500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.7,
+        "count": 1138,
+        "baseValue": 4.7,
+        "baseCount": 1138
+      },
+      "images": [
+        {
+          "id": "ch857_b4bk_a0",
+          "url": "/media/products/tabby-shoulder-bag-26-ch857/0.jpg",
+          "local": true
+        },
+        {
+          "id": "ch857_b4bk_a3",
+          "url": "/media/products/tabby-shoulder-bag-26-ch857/1.jpg",
+          "local": true
+        },
+        {
+          "id": "ch857_b4bk_a6",
+          "url": "/media/products/tabby-shoulder-bag-26-ch857/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-shoulder-bag-26-ch857/0.jpg",
+      "description": "The Tabby Shoulder Bag 26 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CH857"
+        }
+      ],
+      "position": 1,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-shoulder-bag-26/CH857.html?frp=CH857+B4%2FBK"
+    },
+    {
+      "id": "tabby-shoulder-bag-20-cy201",
+      "slug": "tabby-shoulder-bag-20",
+      "sku": "CY201 B4/BK",
+      "productCode": "CY201",
+      "name": "Tabby Shoulder Bag 20",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 39500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.8,
+        "count": 653,
+        "baseValue": 4.8,
+        "baseCount": 653
+      },
+      "images": [
+        {
+          "id": "cy201_b4bk_a0",
+          "url": "/media/products/tabby-shoulder-bag-20-cy201/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cy201_b4bk_a3",
+          "url": "/media/products/tabby-shoulder-bag-20-cy201/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cy201_b4bk_a5",
+          "url": "/media/products/tabby-shoulder-bag-20-cy201/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-shoulder-bag-20-cy201/0.jpg",
+      "description": "The Tabby Shoulder Bag 20 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CY201"
+        }
+      ],
+      "position": 2,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-shoulder-bag-20/CY201.html?frp=CY201+B4%2FBK"
+    },
+    {
+      "id": "chelsea-shoulder-bag-26-cfr23",
+      "slug": "chelsea-shoulder-bag-26",
+      "sku": "CFR23 B4/BK",
+      "productCode": "CFR23",
+      "name": "Chelsea Shoulder Bag 26",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 27500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Chelsea",
+      "rating": {
+        "value": 4.5,
+        "count": 4,
+        "baseValue": 4.5,
+        "baseCount": 4
+      },
+      "images": [
+        {
+          "id": "cfr23_b4bk_a0",
+          "url": "/media/products/chelsea-shoulder-bag-26-cfr23/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cfr23_b4bk_a3",
+          "url": "/media/products/chelsea-shoulder-bag-26-cfr23/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cfr23_b4bk_a5",
+          "url": "/media/products/chelsea-shoulder-bag-26-cfr23/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/chelsea-shoulder-bag-26-cfr23/0.jpg",
+      "description": "The Chelsea Shoulder Bag 26 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Chelsea"
+        },
+        {
+          "label": "Style number",
+          "value": "CFR23"
+        }
+      ],
+      "position": 3,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/chelsea-shoulder-bag-26/CFR23.html?frp=CFR23+B4%2FBK"
+    },
+    {
+      "id": "brooklyn-shoulder-bag-28-cu068",
+      "slug": "brooklyn-shoulder-bag-28",
+      "sku": "CU068 B4/BK",
+      "productCode": "CU068",
+      "name": "Brooklyn Shoulder Bag 28",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 35000,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Brooklyn",
+      "rating": {
+        "value": 4.7,
+        "count": 1687,
+        "baseValue": 4.7,
+        "baseCount": 1687
+      },
+      "images": [
+        {
+          "id": "cu068_b4bk_a0",
+          "url": "/media/products/brooklyn-shoulder-bag-28-cu068/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cu068_b4bk_a3",
+          "url": "/media/products/brooklyn-shoulder-bag-28-cu068/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cu068_b4bk_a5",
+          "url": "/media/products/brooklyn-shoulder-bag-28-cu068/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/brooklyn-shoulder-bag-28-cu068/0.jpg",
+      "description": "The Brooklyn Shoulder Bag 28 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Brooklyn"
+        },
+        {
+          "label": "Style number",
+          "value": "CU068"
+        }
+      ],
+      "position": 4,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/brooklyn-shoulder-bag-28/CU068.html?frp=CU068+B4%2FBK"
+    },
+    {
+      "id": "tabby-chain-crossbody-bag-19-cbf14",
+      "slug": "tabby-chain-crossbody-bag-19",
+      "sku": "CBF14 B4/BK",
+      "productCode": "CBF14",
+      "name": "Tabby Chain Crossbody Bag 19",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 27500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Crossbody Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.8,
+        "count": 76,
+        "baseValue": 4.8,
+        "baseCount": 76
+      },
+      "images": [
+        {
+          "id": "cbf14_b4bk_a0",
+          "url": "/media/products/tabby-chain-crossbody-bag-19-cbf14/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cbf14_b4bk_a3",
+          "url": "/media/products/tabby-chain-crossbody-bag-19-cbf14/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cbf14_b4bk_a5",
+          "url": "/media/products/tabby-chain-crossbody-bag-19-cbf14/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-chain-crossbody-bag-19-cbf14/0.jpg",
+      "description": "The Tabby Chain Crossbody Bag 19 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CBF14"
+        }
+      ],
+      "position": 5,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-chain-crossbody-bag-19/CBF14.html?frp=CBF14+B4%2FBK"
+    },
+    {
+      "id": "tabby-shoulder-bag-20-cm546",
+      "slug": "tabby-shoulder-bag-20",
+      "sku": "CM546 V5BLK",
+      "productCode": "CM546",
+      "name": "Tabby Shoulder Bag 20",
+      "color": "Pewter/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 39500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.8,
+        "count": 653,
+        "baseValue": 4.8,
+        "baseCount": 653
+      },
+      "images": [
+        {
+          "id": "cm546_v5blk_a0",
+          "url": "/media/products/tabby-shoulder-bag-20-cm546/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cm546_v5blk_a3",
+          "url": "/media/products/tabby-shoulder-bag-20-cm546/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cm546_v5blk_a5",
+          "url": "/media/products/tabby-shoulder-bag-20-cm546/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-shoulder-bag-20-cm546/0.jpg",
+      "description": "The Tabby Shoulder Bag 20 is crafted in leather and finished in pewter/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Pewter/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CM546"
+        }
+      ],
+      "position": 6,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-shoulder-bag-20/CM546.html?frp=CM546+V5BLK"
+    },
+    {
+      "id": "chelsea-shoulder-bag-30-cds58",
+      "slug": "chelsea-shoulder-bag-30",
+      "sku": "CDS58 B4/BK",
+      "productCode": "CDS58",
+      "name": "Chelsea Shoulder Bag 30",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 35000,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "out_of_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Chelsea",
+      "rating": {
+        "value": 4.8,
+        "count": 332,
+        "baseValue": 4.8,
+        "baseCount": 332
+      },
+      "images": [
+        {
+          "id": "cds58_b4bk_a0",
+          "url": "/media/products/chelsea-shoulder-bag-30-cds58/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cds58_b4bk_a3",
+          "url": "/media/products/chelsea-shoulder-bag-30-cds58/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cds58_b4bk_a5",
+          "url": "/media/products/chelsea-shoulder-bag-30-cds58/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/chelsea-shoulder-bag-30-cds58/0.jpg",
+      "description": "The Chelsea Shoulder Bag 30 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Chelsea"
+        },
+        {
+          "label": "Style number",
+          "value": "CDS58"
+        }
+      ],
+      "position": 7,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/chelsea-shoulder-bag-30/CDS58.html?frp=CDS58+B4%2FBK"
+    },
+    {
+      "id": "jet-shoulder-bag-cam16",
+      "slug": "jet-shoulder-bag",
+      "sku": "CAM16 B4/BK",
+      "productCode": "CAM16",
+      "name": "Jet Shoulder Bag",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 32500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Jet",
+      "rating": {
+        "value": 4.9,
+        "count": 192,
+        "baseValue": 4.9,
+        "baseCount": 192
+      },
+      "images": [
+        {
+          "id": "cam16_b4bk_a0",
+          "url": "/media/products/jet-shoulder-bag-cam16/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cam16_b4bk_a3",
+          "url": "/media/products/jet-shoulder-bag-cam16/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cam16_b4bk_a5",
+          "url": "/media/products/jet-shoulder-bag-cam16/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/jet-shoulder-bag-cam16/0.jpg",
+      "description": "The Jet Shoulder Bag is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Jet collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Jet"
+        },
+        {
+          "label": "Style number",
+          "value": "CAM16"
+        }
+      ],
+      "position": 8,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/jet-shoulder-bag/CAM16.html?frp=CAM16+B4%2FBK"
+    },
+    {
+      "id": "tabby-shoulder-bag-26-with-pillow-quilting-cp150",
+      "slug": "tabby-shoulder-bag-26-with-pillow-quilting",
+      "sku": "CP150 B4/BK",
+      "productCode": "CP150",
+      "name": "Tabby Shoulder Bag 26 With Pillow Quilting",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "LEATHER",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 57500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.7,
+        "count": 1138,
+        "baseValue": 4.7,
+        "baseCount": 1138
+      },
+      "images": [
+        {
+          "id": "cp150_b4bk_a0",
+          "url": "/media/products/tabby-shoulder-bag-26-with-pillow-quilting-cp150/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cp150_b4bk_a3",
+          "url": "/media/products/tabby-shoulder-bag-26-with-pillow-quilting-cp150/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cp150_b4bk_a5",
+          "url": "/media/products/tabby-shoulder-bag-26-with-pillow-quilting-cp150/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-shoulder-bag-26-with-pillow-quilting-cp150/0.jpg",
+      "description": "The Tabby Shoulder Bag 26 With Pillow Quilting is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "LEATHER"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CP150"
+        }
+      ],
+      "position": 9,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-shoulder-bag-26-with-pillow-quilting/CP150.html?frp=CP150+B4%2FBK"
+    },
+    {
+      "id": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99",
+      "slug": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard",
+      "sku": "CFQ99 B4/MS",
+      "productCode": "CFQ99",
+      "name": "Soft Tabby Shoulder Bag 20 In Crystal Signature Jacquard",
+      "color": "Brass/Mushroom",
+      "colorFamily": "Mushroom",
+      "material": "Cotton",
+      "materialFamily": "Signature Jacquard",
+      "brand": "COACH",
+      "price": 47500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.8,
+        "count": 653,
+        "baseValue": 4.8,
+        "baseCount": 653
+      },
+      "images": [
+        {
+          "id": "cfq99_b4ms_a0",
+          "url": "/media/products/soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cfq99_b4ms_a3",
+          "url": "/media/products/soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cfq99_b4ms_a5",
+          "url": "/media/products/soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99/0.jpg",
+      "description": "The Soft Tabby Shoulder Bag 20 In Crystal Signature Jacquard is crafted in cotton and finished in brass/mushroom. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Cotton"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Mushroom"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CFQ99"
+        }
+      ],
+      "position": 10,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard/CFQ99.html?frp=CFQ99+B4%2FMS"
+    },
+    {
+      "id": "tabby-shoulder-bag-20-with-pillow-quilting-cp149",
+      "slug": "tabby-shoulder-bag-20-with-pillow-quilting",
+      "sku": "CP149 LHBLK",
+      "productCode": "CP149",
+      "name": "Tabby Shoulder Bag 20 With Pillow Quilting",
+      "color": "Silver/Black",
+      "colorFamily": "Black",
+      "material": "LEATHER",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 45000,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "out_of_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.8,
+        "count": 653,
+        "baseValue": 4.8,
+        "baseCount": 653
+      },
+      "images": [
+        {
+          "id": "cp149_lhblk_a0",
+          "url": "/media/products/tabby-shoulder-bag-20-with-pillow-quilting-cp149/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cp149_lhblk_a3",
+          "url": "/media/products/tabby-shoulder-bag-20-with-pillow-quilting-cp149/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cp149_lhblk_a5",
+          "url": "/media/products/tabby-shoulder-bag-20-with-pillow-quilting-cp149/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-shoulder-bag-20-with-pillow-quilting-cp149/0.jpg",
+      "description": "The Tabby Shoulder Bag 20 With Pillow Quilting is crafted in leather and finished in silver/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "LEATHER"
+        },
+        {
+          "label": "Colour",
+          "value": "Silver/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CP149"
+        }
+      ],
+      "position": 11,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-shoulder-bag-20-with-pillow-quilting/CP149.html?frp=CP149+LHBLK"
+    },
+    {
+      "id": "brooklyn-shoulder-bag-39-cu044",
+      "slug": "brooklyn-shoulder-bag-39",
+      "sku": "CU044 B4/BK",
+      "productCode": "CU044",
+      "name": "Brooklyn Shoulder Bag 39",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 45000,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Brooklyn",
+      "rating": {
+        "value": 4.8,
+        "count": 561,
+        "baseValue": 4.8,
+        "baseCount": 561
+      },
+      "images": [
+        {
+          "id": "cu044_b4bk_a0",
+          "url": "/media/products/brooklyn-shoulder-bag-39-cu044/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cu044_b4bk_a3",
+          "url": "/media/products/brooklyn-shoulder-bag-39-cu044/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cu044_b4bk_a5",
+          "url": "/media/products/brooklyn-shoulder-bag-39-cu044/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/brooklyn-shoulder-bag-39-cu044/0.jpg",
+      "description": "The Brooklyn Shoulder Bag 39 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Brooklyn"
+        },
+        {
+          "label": "Style number",
+          "value": "CU044"
+        }
+      ],
+      "position": 12,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/brooklyn-shoulder-bag-39/CU044.html?frp=CU044+B4%2FBK"
+    },
+    {
+      "id": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+      "slug": "tabby-chain-crossbody-bag-19-with-quilting",
+      "sku": "CBH23 B4/BK",
+      "productCode": "CBH23",
+      "name": "Tabby Chain Crossbody Bag 19 With Quilting",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 35000,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Crossbody Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.8,
+        "count": 76,
+        "baseValue": 4.8,
+        "baseCount": 76
+      },
+      "images": [
+        {
+          "id": "cbh23_b4bk_a0",
+          "url": "/media/products/tabby-chain-crossbody-bag-19-with-quilting-cbh23/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cbh23_b4bk_a3",
+          "url": "/media/products/tabby-chain-crossbody-bag-19-with-quilting-cbh23/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cbh23_b4bk_a5",
+          "url": "/media/products/tabby-chain-crossbody-bag-19-with-quilting-cbh23/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-chain-crossbody-bag-19-with-quilting-cbh23/0.jpg",
+      "description": "The Tabby Chain Crossbody Bag 19 With Quilting is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CBH23"
+        }
+      ],
+      "position": 13,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-chain-crossbody-bag-19-with-quilting/CBH23.html?frp=CBH23+B4%2FBK"
+    },
+    {
+      "id": "chelsea-shoulder-bag-30-with-chain-cds61",
+      "slug": "chelsea-shoulder-bag-30-with-chain",
+      "sku": "CDS61 B4/BK",
+      "productCode": "CDS61",
+      "name": "Chelsea Shoulder Bag 30 With Chain",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 37500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Chelsea",
+      "rating": {
+        "value": 4.8,
+        "count": 332,
+        "baseValue": 4.8,
+        "baseCount": 332
+      },
+      "images": [
+        {
+          "id": "cds61_b4bk_a0",
+          "url": "/media/products/chelsea-shoulder-bag-30-with-chain-cds61/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cds61_b4bk_a3",
+          "url": "/media/products/chelsea-shoulder-bag-30-with-chain-cds61/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cds61_b4bk_a5",
+          "url": "/media/products/chelsea-shoulder-bag-30-with-chain-cds61/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/chelsea-shoulder-bag-30-with-chain-cds61/0.jpg",
+      "description": "The Chelsea Shoulder Bag 30 With Chain is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Chelsea collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Chelsea"
+        },
+        {
+          "label": "Style number",
+          "value": "CDS61"
+        }
+      ],
+      "position": 14,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/chelsea-shoulder-bag-30-with-chain/CDS61.html?frp=CDS61+B4%2FBK"
+    },
+    {
+      "id": "tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34",
+      "slug": "tabby-shoulder-bag-26-in-crystal-signature-jacquard",
+      "sku": "CDZ34 B4/MS",
+      "productCode": "CDZ34",
+      "name": "Tabby Shoulder Bag 26 In Crystal Signature Jacquard",
+      "color": "B4/Mushroom",
+      "colorFamily": "Mushroom",
+      "material": "Other",
+      "materialFamily": "Signature Jacquard",
+      "brand": "COACH",
+      "price": 57500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Tabby",
+      "rating": {
+        "value": 4.7,
+        "count": 1138,
+        "baseValue": 4.7,
+        "baseCount": 1138
+      },
+      "images": [
+        {
+          "id": "cdz34_b4ms_a0",
+          "url": "/media/products/tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cdz34_b4ms_a3",
+          "url": "/media/products/tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cdz34_b4ms_a5",
+          "url": "/media/products/tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34/0.jpg",
+      "description": "The Tabby Shoulder Bag 26 In Crystal Signature Jacquard is crafted in other and finished in b4/mushroom. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Tabby collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Other"
+        },
+        {
+          "label": "Colour",
+          "value": "B4/Mushroom"
+        },
+        {
+          "label": "Collection",
+          "value": "Tabby"
+        },
+        {
+          "label": "Style number",
+          "value": "CDZ34"
+        }
+      ],
+      "position": 15,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/tabby-shoulder-bag-26-in-crystal-signature-jacquard/CDZ34.html?frp=CDZ34+B4%2FMS"
+    },
+    {
+      "id": "brooklyn-shoulder-bag-26-cft34",
+      "slug": "brooklyn-shoulder-bag-26",
+      "sku": "CFT34 B4/BK",
+      "productCode": "CFT34",
+      "name": "Brooklyn Shoulder Bag 26",
+      "color": "Brass/Black",
+      "colorFamily": "Black",
+      "material": "Leather",
+      "materialFamily": "Leather",
+      "brand": "COACH",
+      "price": 22500,
+      "compareAtPrice": null,
+      "currency": "GBP",
+      "availability": "in_stock",
+      "category": {
+        "slug": "women/bags/shoulder-bags",
+        "name": "Shoulder Bags",
+        "path": [
+          "Women",
+          "Bags",
+          "Shoulder Bags"
+        ]
+      },
+      "type": "Shoulder Bags",
+      "collection": "Brooklyn",
+      "rating": {
+        "value": 4.6,
+        "count": 16,
+        "baseValue": 4.6,
+        "baseCount": 16
+      },
+      "images": [
+        {
+          "id": "cft34_b4bk_a0",
+          "url": "/media/products/brooklyn-shoulder-bag-26-cft34/0.jpg",
+          "local": true
+        },
+        {
+          "id": "cft34_b4bk_a3",
+          "url": "/media/products/brooklyn-shoulder-bag-26-cft34/1.jpg",
+          "local": true
+        },
+        {
+          "id": "cft34_b4bk_a5",
+          "url": "/media/products/brooklyn-shoulder-bag-26-cft34/2.jpg",
+          "local": true
+        }
+      ],
+      "image": "/media/products/brooklyn-shoulder-bag-26-cft34/0.jpg",
+      "description": "The Brooklyn Shoulder Bag 26 is crafted in leather and finished in brass/black. Clean lines, considered proportions and signature COACH hardware make it an everyday silhouette that works from morning to night. Part of the Brooklyn collection.",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Leather"
+        },
+        {
+          "label": "Colour",
+          "value": "Brass/Black"
+        },
+        {
+          "label": "Collection",
+          "value": "Brooklyn"
+        },
+        {
+          "label": "Style number",
+          "value": "CFT34"
+        }
+      ],
+      "position": 16,
+      "source": "uk.coach.com/shop/women/bags/shoulder-bags.html",
+      "url": "https://uk.coach.com/products/brooklyn-shoulder-bag-26/CFT34.html?frp=CFT34+B4%2FBK"
+    }
+  ]
+}

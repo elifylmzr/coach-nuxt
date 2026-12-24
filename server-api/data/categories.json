@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "women",
+    "name": "Women",
+    "parentSlug": null,
+    "description": "Bags, wallets, shoes, ready-to-wear and accessories for women."
+  },
+  {
+    "slug": "women-bags",
+    "name": "Shoulder Bags",
+    "parentSlug": "women",
+    "description": "Shoulder bags, hobos and totes in signature COACH leathers."
+  },
+  {
+    "slug": "women-crossbody",
+    "name": "Crossbody Bags",
+    "parentSlug": "women",
+    "description": "Hands-free crossbodies and chain bags."
+  },
+  {
+    "slug": "women-wallets",
+    "name": "Wallets & Wristlets",
+    "parentSlug": "women",
+    "description": "Zip wallets, snap wallets and card cases."
+  },
+  {
+    "slug": "women-shoes",
+    "name": "Shoes",
+    "parentSlug": "women",
+    "description": "Sneakers, booties and sandals."
+  },
+  {
+    "slug": "women-clothing",
+    "name": "Ready-to-Wear",
+    "parentSlug": "women",
+    "description": "Denim, leather and everyday essentials."
+  },
+  {
+    "slug": "women-accessories",
+    "name": "Accessories",
+    "parentSlug": "women",
+    "description": "Bag charms, hats and small treats."
+  },
+  {
+    "slug": "men",
+    "name": "Men's",
+    "parentSlug": null,
+    "description": "Bags, sneakers and jackets for men."
+  },
+  {
+    "slug": "men-bags",
+    "name": "Bags",
+    "parentSlug": "men",
+    "description": "Backpacks, totes and crossbodies."
+  },
+  {
+    "slug": "men-shoes",
+    "name": "Shoes",
+    "parentSlug": "men",
+    "description": "Leather sneakers."
+  },
+  {
+    "slug": "men-clothing",
+    "name": "Ready-to-Wear",
+    "parentSlug": "men",
+    "description": "Jackets in denim, suede and quilted nylon."
+  },
+  {
+    "slug": "fragrance",
+    "name": "Fragrance",
+    "parentSlug": null,
+    "description": "COACH eau de parfum and eau de toilette."
+  },
+  {
+    "slug": "gifts",
+    "name": "Gifts",
+    "parentSlug": null,
+    "description": "Gift ideas for every budget."
+  },
+  {
+    "slug": "gifts-under-150",
+    "name": "Gifts Under £150",
+    "parentSlug": "gifts",
+    "description": "Small treats that still feel special."
+  }
+]

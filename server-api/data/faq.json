@@ -1,0 +1,50 @@
+[
+  {
+    "id": "f1",
+    "group": "Orders",
+    "question": "How can I track my order?",
+    "answer": "Sign in and open My Orders. Each order shows its current status."
+  },
+  {
+    "id": "f2",
+    "group": "Orders",
+    "question": "Can I change my order after placing it?",
+    "answer": "Orders are processed quickly. Contact us within one hour and we will try to help."
+  },
+  {
+    "id": "f3",
+    "group": "Delivery",
+    "question": "How much is delivery?",
+    "answer": "Standard delivery is £4.95 and complimentary on orders over £250. Express delivery is £12."
+  },
+  {
+    "id": "f4",
+    "group": "Delivery",
+    "question": "Do you ship outside the UK?",
+    "answer": "This demo store only simulates UK delivery."
+  },
+  {
+    "id": "f5",
+    "group": "Returns",
+    "question": "What is your returns policy?",
+    "answer": "Unworn items can be returned within 30 days for a full refund."
+  },
+  {
+    "id": "f6",
+    "group": "Returns",
+    "question": "Are sale items returnable?",
+    "answer": "Yes, sale items follow the same 30-day policy."
+  },
+  {
+    "id": "f7",
+    "group": "Payment",
+    "question": "Which payment methods do you accept?",
+    "answer": "Card, PayPal and Klarna are shown. All payments in this demo are simulated."
+  },
+  {
+    "id": "f8",
+    "group": "Account",
+    "question": "I forgot my password.",
+    "answer": "Use “Forgot password” on the sign-in page to receive a reset link."
+  }
+]

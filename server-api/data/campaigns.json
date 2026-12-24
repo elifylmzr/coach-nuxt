@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "winter-sale",
+    "title": "Winter Sale",
+    "subtitle": "Up to 30% off selected styles",
+    "discountLabel": "Up to 30% off",
+    "endsAt": "2027-01-31T23:59:00Z",
+    "heroColor": "#7a1e1e"
+  },
+  {
+    "slug": "gift-shop",
+    "title": "The Gift Shop",
+    "subtitle": "Find styles for everything the holidays bring",
+    "discountLabel": "Complimentary gift wrap",
+    "endsAt": "2026-12-24T23:59:00Z",
+    "heroColor": "#24382c"
+  },
+  {
+    "slug": "new-arrivals",
+    "title": "New Arrivals",
+    "subtitle": "New season · Autumn 2026",
+    "discountLabel": "Just in",
+    "endsAt": "2027-03-01T00:00:00Z",
+    "heroColor": "#1d1d1d"
+  },
+  {
+    "slug": "members-week",
+    "title": "Members Week",
+    "subtitle": "An extra 15% off with code COACH15",
+    "discountLabel": "Extra 15%",
+    "endsAt": "2027-02-14T23:59:00Z",
+    "heroColor": "#3b3f6b"
+  }
+]

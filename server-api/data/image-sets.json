@@ -1,0 +1,439 @@
+{
+ "brooklyn-26": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/brooklyn-26-0.jpg",
+   "/images/products/brooklyn-26-1.jpg",
+   "/images/products/brooklyn-26-2.jpg"
+  ]
+ },
+ "brooklyn-28": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/brooklyn-28-0.jpg",
+   "/images/products/brooklyn-28-1.jpg",
+   "/images/products/brooklyn-28-2.jpg"
+  ]
+ },
+ "brooklyn-39": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/brooklyn-39-0.jpg",
+   "/images/products/brooklyn-39-1.jpg",
+   "/images/products/brooklyn-39-2.jpg"
+  ]
+ },
+ "chelsea-26": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/chelsea-26-0.jpg",
+   "/images/products/chelsea-26-1.jpg",
+   "/images/products/chelsea-26-2.jpg"
+  ]
+ },
+ "chelsea-30": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/chelsea-30-0.jpg",
+   "/images/products/chelsea-30-1.jpg",
+   "/images/products/chelsea-30-2.jpg"
+  ]
+ },
+ "chelsea-chain": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/chelsea-chain-0.jpg",
+   "/images/products/chelsea-chain-1.jpg",
+   "/images/products/chelsea-chain-2.jpg"
+  ]
+ },
+ "jet": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/jet-0.jpg",
+   "/images/products/jet-1.jpg",
+   "/images/products/jet-2.jpg"
+  ]
+ },
+ "soft-jacquard": {
+  "colorName": "Signature Tan",
+  "colorHex": "#b48a6a",
+  "images": [
+   "/images/products/soft-jacquard-0.jpg",
+   "/images/products/soft-jacquard-1.jpg",
+   "/images/products/soft-jacquard-2.jpg"
+  ]
+ },
+ "chain-xbody": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/chain-xbody-0.jpg",
+   "/images/products/chain-xbody-1.jpg",
+   "/images/products/chain-xbody-2.jpg"
+  ]
+ },
+ "chain-xbody-quilt": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/chain-xbody-quilt-0.jpg",
+   "/images/products/chain-xbody-quilt-1.jpg",
+   "/images/products/chain-xbody-quilt-2.jpg"
+  ]
+ },
+ "tabby20-a": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/tabby20-a-0.jpg",
+   "/images/products/tabby20-a-1.jpg",
+   "/images/products/tabby20-a-2.jpg"
+  ]
+ },
+ "tabby20-b": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/tabby20-b-0.jpg",
+   "/images/products/tabby20-b-1.jpg",
+   "/images/products/tabby20-b-2.jpg"
+  ]
+ },
+ "tabby20-quilt": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/tabby20-quilt-0.jpg",
+   "/images/products/tabby20-quilt-1.jpg",
+   "/images/products/tabby20-quilt-2.jpg"
+  ]
+ },
+ "tabby26-black": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/tabby26-black-0.jpg",
+   "/images/products/tabby26-black-1.jpg",
+   "/images/products/tabby26-black-2.jpg"
+  ]
+ },
+ "tabby26-jacquard": {
+  "colorName": "Signature Tan",
+  "colorHex": "#b48a6a",
+  "images": [
+   "/images/products/tabby26-jacquard-0.jpg",
+   "/images/products/tabby26-jacquard-1.jpg",
+   "/images/products/tabby26-jacquard-2.jpg"
+  ]
+ },
+ "tabby26-quilt": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/tabby26-quilt-0.jpg",
+   "/images/products/tabby26-quilt-1.jpg",
+   "/images/products/tabby26-quilt-2.jpg"
+  ]
+ },
+ "tabby26-chalk": {
+  "colorName": "Chalk",
+  "colorHex": "#ece6da",
+  "images": [
+   "/images/products/tabby26-chalk-0.jpg",
+   "/images/products/tabby26-chalk-1.jpg",
+   "/images/products/tabby26-chalk-2.jpg",
+   "/images/products/tabby26-chalk-3.jpg"
+  ]
+ },
+ "tabby26-saddle": {
+  "colorName": "Saddle",
+  "colorHex": "#8b5a2b",
+  "images": [
+   "/images/products/tabby26-saddle-0.jpg"
+  ]
+ },
+ "tabby-burgundy": {
+  "colorName": "Burgundy",
+  "colorHex": "#6e1f2d",
+  "images": [
+   "/images/products/tabby-burgundy-0.jpg"
+  ]
+ },
+ "tabby-denim": {
+  "colorName": "Denim",
+  "colorHex": "#3d5a80",
+  "images": [
+   "/images/products/tabby-denim-0.jpg"
+  ]
+ },
+ "tabby-cherry": {
+  "colorName": "Denim",
+  "colorHex": "#3d5a80",
+  "images": [
+   "/images/products/tabby-cherry-0.jpg"
+  ]
+ },
+ "tabby-chain-sig": {
+  "colorName": "Signature Brown",
+  "colorHex": "#5a3a28",
+  "images": [
+   "/images/products/tabby-chain-sig-0.jpg",
+   "/images/products/tabby-chain-sig-1.jpg",
+   "/images/products/tabby-chain-sig-2.jpg"
+  ]
+ },
+ "hobo-burgundy": {
+  "colorName": "Burgundy",
+  "colorHex": "#6e1f2d",
+  "images": [
+   "/images/products/hobo-burgundy-0.jpg"
+  ]
+ },
+ "hobo-burgundy-2": {
+  "colorName": "Burgundy",
+  "colorHex": "#6e1f2d",
+  "images": [
+   "/images/products/hobo-burgundy-2-0.jpg"
+  ]
+ },
+ "hobo-black": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/hobo-black-0.jpg"
+  ]
+ },
+ "hobo-check": {
+  "colorName": "Chalk",
+  "colorHex": "#ece6da",
+  "images": [
+   "/images/products/hobo-check-0.jpg"
+  ]
+ },
+ "shoulder-black": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/shoulder-black-0.jpg",
+   "/images/products/shoulder-black-1.jpg",
+   "/images/products/shoulder-black-2.jpg"
+  ]
+ },
+ "shoulder-suede": {
+  "colorName": "Saddle",
+  "colorHex": "#8b5a2b",
+  "images": [
+   "/images/products/shoulder-suede-0.jpg",
+   "/images/products/shoulder-suede-1.jpg",
+   "/images/products/shoulder-suede-2.jpg"
+  ]
+ },
+ "chelsea-olive": {
+  "colorName": "Forest",
+  "colorHex": "#4f5a2e",
+  "images": [
+   "/images/products/chelsea-olive-0.jpg"
+  ]
+ },
+ "xbody-suede": {
+  "colorName": "Saddle",
+  "colorHex": "#8b5a2b",
+  "images": [
+   "/images/products/xbody-suede-0.jpg",
+   "/images/products/xbody-suede-1.jpg",
+   "/images/products/xbody-suede-2.jpg"
+  ]
+ },
+ "xbody-sig": {
+  "colorName": "Signature Tan",
+  "colorHex": "#b48a6a",
+  "images": [
+   "/images/products/xbody-sig-0.jpg"
+  ]
+ },
+ "tote-taupe": {
+  "colorName": "Taupe",
+  "colorHex": "#8f8174",
+  "images": [
+   "/images/products/tote-taupe-0.jpg",
+   "/images/products/tote-taupe-1.jpg"
+  ]
+ },
+ "tote-black": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/tote-black-0.jpg"
+  ]
+ },
+ "bucket-shearling": {
+  "colorName": "Taupe",
+  "colorHex": "#c9a77c",
+  "images": [
+   "/images/products/bucket-shearling-0.jpg"
+  ]
+ },
+ "satchel-suede": {
+  "colorName": "Saddle",
+  "colorHex": "#5a3a28",
+  "images": [
+   "/images/products/satchel-suede-0.jpg"
+  ]
+ },
+ "satchel-chalk": {
+  "colorName": "Chalk",
+  "colorHex": "#ece6da",
+  "images": [
+   "/images/products/satchel-chalk-0.jpg"
+  ]
+ },
+ "satchel-sig": {
+  "colorName": "Signature Tan",
+  "colorHex": "#b48a6a",
+  "images": [
+   "/images/products/satchel-sig-0.jpg"
+  ]
+ },
+ "frame-sig": {
+  "colorName": "Signature Tan",
+  "colorHex": "#b48a6a",
+  "images": [
+   "/images/products/frame-sig-0.jpg"
+  ]
+ },
+ "backpack": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/backpack-0.jpg"
+  ]
+ },
+ "wallet-sig": {
+  "colorName": "Signature Tan",
+  "colorHex": "#b48a6a",
+  "images": [
+   "/images/products/wallet-sig-0.jpg"
+  ]
+ },
+ "sneaker": {
+  "colorName": "Chalk",
+  "colorHex": "#ece6da",
+  "images": [
+   "/images/products/sneaker-0.jpg"
+  ]
+ },
+ "boot-suede": {
+  "colorName": "Saddle",
+  "colorHex": "#8b5a2b",
+  "images": [
+   "/images/products/boot-suede-0.jpg"
+  ]
+ },
+ "sandal": {
+  "colorName": "Black",
+  "colorHex": "#1b1b1b",
+  "images": [
+   "/images/products/sandal-0.jpg",
+   "/images/products/sandal-1.jpg"
+  ]
+ },
+ "dress-denim": {
+  "colorName": "Denim",
+  "colorHex": "#3d5a80",
+  "images": [
+   "/images/products/dress-denim-0.jpg"
+  ]
+ },
+ "tee-brown": {
+  "colorName": "Saddle",
+  "colorHex": "#7a4f33",
+  "images": [
+   "/images/products/tee-brown-0.jpg"
+  ]
+ },
+ "jacket-denim-w": {
+  "colorName": "Denim",
+  "colorHex": "#3d5a80",
+  "images": [
+   "/images/products/jacket-denim-w-0.jpg"
+  ]
+ },
+ "jacket-denim-w2": {
+  "colorName": "Denim",
+  "colorHex": "#3d5a80",
+  "images": [
+   "/images/products/jacket-denim-w2-0.jpg"
+  ]
+ },
+ "jacket-leather": {
+  "colorName": "Saddle",
+  "colorHex": "#5a3a28",
+  "images": [
+   "/images/products/jacket-leather-0.jpg"
+  ]
+ },
+ "jacket-denim-m": {
+  "colorName": "Denim",
+  "colorHex": "#3d5a80",
+  "images": [
+   "/images/products/jacket-denim-m-0.jpg"
+  ]
+ },
+ "jacket-suede-m": {
+  "colorName": "Saddle",
+  "colorHex": "#6b4630",
+  "images": [
+   "/images/products/jacket-suede-m-0.jpg"
+  ]
+ },
+ "jacket-quilt-m": {
+  "colorName": "Forest",
+  "colorHex": "#4f5a2e",
+  "images": [
+   "/images/products/jacket-quilt-m-0.jpg"
+  ]
+ },
+ "charm-moon": {
+  "colorName": "Gold",
+  "colorHex": "#c9a14a",
+  "images": [
+   "/images/products/charm-moon-0.jpg"
+  ]
+ },
+ "hood-red": {
+  "colorName": "Red",
+  "colorHex": "#b3121d",
+  "images": [
+   "/images/products/hood-red-0.jpg"
+  ]
+ },
+ "fragrance-blue": {
+  "colorName": "Blue",
+  "colorHex": "#22446b",
+  "images": [
+   "/images/products/fragrance-blue-0.jpg"
+  ]
+ },
+ "fragrance-pink": {
+  "colorName": "Blush",
+  "colorHex": "#e3b7b0",
+  "images": [
+   "/images/products/fragrance-pink-0.jpg"
+  ]
+ },
+ "fragrance-red": {
+  "colorName": "Red",
+  "colorHex": "#b3121d",
+  "images": [
+   "/images/products/fragrance-red-0.jpg"
+  ]
+ }
+}

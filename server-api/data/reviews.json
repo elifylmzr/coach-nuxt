@@ -1,0 +1,2729 @@
+[
+  {
+    "id": "rv-0-0",
+    "productId": "tabby-shoulder-bag-26-ch857",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-05-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-0-1",
+    "productId": "tabby-shoulder-bag-26-ch857",
+    "author": "Jack M.",
+    "rating": 2,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-0-2",
+    "productId": "tabby-shoulder-bag-26-ch857",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-03-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-1-0",
+    "productId": "tabby-shoulder-bag-20-cy201",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-05-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-1-1",
+    "productId": "tabby-shoulder-bag-20-cy201",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-1-2",
+    "productId": "tabby-shoulder-bag-20-cy201",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-2-0",
+    "productId": "chelsea-shoulder-bag-26-cfr23",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-01-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-3-0",
+    "productId": "brooklyn-shoulder-bag-28-cu068",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-05-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-5-0",
+    "productId": "tabby-shoulder-bag-20-cm546",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-5-1",
+    "productId": "tabby-shoulder-bag-20-cm546",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-7-0",
+    "productId": "jet-shoulder-bag-cam16",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-02-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-8-0",
+    "productId": "tabby-shoulder-bag-26-with-pillow-quilting-cp150",
+    "author": "Grace P.",
+    "rating": 2,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-08-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-8-1",
+    "productId": "tabby-shoulder-bag-26-with-pillow-quilting-cp150",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-8-2",
+    "productId": "tabby-shoulder-bag-26-with-pillow-quilting-cp150",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-8-3",
+    "productId": "tabby-shoulder-bag-26-with-pillow-quilting-cp150",
+    "author": "Grace P.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-9-0",
+    "productId": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-09-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-9-1",
+    "productId": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-07-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-9-2",
+    "productId": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99",
+    "author": "Grace P.",
+    "rating": 3,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-9-3",
+    "productId": "soft-tabby-shoulder-bag-20-in-crystal-signature-jacquard-cfq99",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-10-0",
+    "productId": "tabby-shoulder-bag-20-with-pillow-quilting-cp149",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-10-1",
+    "productId": "tabby-shoulder-bag-20-with-pillow-quilting-cp149",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-04-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-10-2",
+    "productId": "tabby-shoulder-bag-20-with-pillow-quilting-cp149",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-08-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-10-3",
+    "productId": "tabby-shoulder-bag-20-with-pillow-quilting-cp149",
+    "author": "Grace P.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-03-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-11-0",
+    "productId": "brooklyn-shoulder-bag-39-cu044",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-11-1",
+    "productId": "brooklyn-shoulder-bag-39-cu044",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-11-2",
+    "productId": "brooklyn-shoulder-bag-39-cu044",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-11-3",
+    "productId": "brooklyn-shoulder-bag-39-cu044",
+    "author": "Grace P.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-11-4",
+    "productId": "brooklyn-shoulder-bag-39-cu044",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-11-5",
+    "productId": "brooklyn-shoulder-bag-39-cu044",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-10-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-12-0",
+    "productId": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-12-1",
+    "productId": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-12-2",
+    "productId": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-14T00:00:00.000Z"
+  },
+  {
+    "id": "rv-12-3",
+    "productId": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-12-4",
+    "productId": "tabby-chain-crossbody-bag-19-with-quilting-cbh23",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-13-0",
+    "productId": "chelsea-shoulder-bag-30-with-chain-cds61",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-06-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-13-1",
+    "productId": "chelsea-shoulder-bag-30-with-chain-cds61",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-03-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-13-2",
+    "productId": "chelsea-shoulder-bag-30-with-chain-cds61",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-05-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-14-0",
+    "productId": "tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-14-1",
+    "productId": "tabby-shoulder-bag-26-in-crystal-signature-jacquard-cdz34",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-15-0",
+    "productId": "brooklyn-shoulder-bag-26-cft34",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-06-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-15-1",
+    "productId": "brooklyn-shoulder-bag-26-cft34",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-03-14T00:00:00.000Z"
+  },
+  {
+    "id": "rv-16-0",
+    "productId": "tabby-shoulder-bag-12-cq116",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-17-0",
+    "productId": "tabby-shoulder-bag-33-cr117",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-17-1",
+    "productId": "tabby-shoulder-bag-33-cr117",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-17-2",
+    "productId": "tabby-shoulder-bag-33-cr117",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-03-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-17-3",
+    "productId": "tabby-shoulder-bag-33-cr117",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-17-4",
+    "productId": "tabby-shoulder-bag-33-cr117",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-03-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-17-5",
+    "productId": "tabby-shoulder-bag-33-cr117",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-03-09T00:00:00.000Z"
+  },
+  {
+    "id": "rv-18-0",
+    "productId": "tabby-top-handle-20-cs118",
+    "author": "Olivia T.",
+    "rating": 3,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-18-1",
+    "productId": "tabby-top-handle-20-cs118",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-18-2",
+    "productId": "tabby-top-handle-20-cs118",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-18-3",
+    "productId": "tabby-top-handle-20-cs118",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-18-4",
+    "productId": "tabby-top-handle-20-cs118",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-06-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-18-5",
+    "productId": "tabby-top-handle-20-cs118",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-19-0",
+    "productId": "tabby-shoulder-bag-26-in-signature-canvas-ct119",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-19-1",
+    "productId": "tabby-shoulder-bag-26-in-signature-canvas-ct119",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-09-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-21-0",
+    "productId": "soft-tabby-shoulder-bag-26-cv121",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-21-1",
+    "productId": "soft-tabby-shoulder-bag-26-cv121",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-05-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-21-2",
+    "productId": "soft-tabby-shoulder-bag-26-cv121",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-21-3",
+    "productId": "soft-tabby-shoulder-bag-26-cv121",
+    "author": "Zeynep A.",
+    "rating": 2,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-02-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-21-4",
+    "productId": "soft-tabby-shoulder-bag-26-cv121",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-08-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-21-5",
+    "productId": "soft-tabby-shoulder-bag-26-cv121",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-22-0",
+    "productId": "tabby-shoulder-bag-26-in-denim-cw122",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-22-1",
+    "productId": "tabby-shoulder-bag-26-in-denim-cw122",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-22-2",
+    "productId": "tabby-shoulder-bag-26-in-denim-cw122",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-22-3",
+    "productId": "tabby-shoulder-bag-26-in-denim-cw122",
+    "author": "Grace P.",
+    "rating": 2,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-10-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-24-0",
+    "productId": "tabby-shoulder-bag-26-with-snakeskin-detail-cy124",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-24-1",
+    "productId": "tabby-shoulder-bag-26-with-snakeskin-detail-cy124",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-09T00:00:00.000Z"
+  },
+  {
+    "id": "rv-24-2",
+    "productId": "tabby-shoulder-bag-26-with-snakeskin-detail-cy124",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-24-3",
+    "productId": "tabby-shoulder-bag-26-with-snakeskin-detail-cy124",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-25-0",
+    "productId": "tabby-pillow-shoulder-bag-18-cz125",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-08-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-26-0",
+    "productId": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-26-1",
+    "productId": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "author": "Jack M.",
+    "rating": 2,
+    "title": "Love it",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-26-2",
+    "productId": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-26-3",
+    "productId": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-05-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-26-4",
+    "productId": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-26-5",
+    "productId": "tabby-shoulder-bag-20-in-burgundy-ca126",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-07-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-27-0",
+    "productId": "soft-tabby-shoulder-bag-20-cb127",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-27-1",
+    "productId": "soft-tabby-shoulder-bag-20-cb127",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-28-0",
+    "productId": "tabby-chain-crossbody-bag-19-in-signature-canvas-cc128",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-29-0",
+    "productId": "tabby-crossbody-wristlet-cd129",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-29-1",
+    "productId": "tabby-crossbody-wristlet-cd129",
+    "author": "Priya S.",
+    "rating": 3,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-05-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-30-0",
+    "productId": "tabby-camera-bag-ce130",
+    "author": "Olivia T.",
+    "rating": 3,
+    "title": "Worth the price",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-30-1",
+    "productId": "tabby-camera-bag-ce130",
+    "author": "Zeynep A.",
+    "rating": 2,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-09-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-30-2",
+    "productId": "tabby-camera-bag-ce130",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-07-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-31-0",
+    "productId": "brooklyn-shoulder-bag-23-cf131",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-04-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-31-1",
+    "productId": "brooklyn-shoulder-bag-23-cf131",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-32-0",
+    "productId": "brooklyn-shoulder-bag-33-cg132",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-03-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-32-1",
+    "productId": "brooklyn-shoulder-bag-33-cg132",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-32-2",
+    "productId": "brooklyn-shoulder-bag-33-cg132",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-32-3",
+    "productId": "brooklyn-shoulder-bag-33-cg132",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-32-4",
+    "productId": "brooklyn-shoulder-bag-33-cg132",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-33-0",
+    "productId": "brooklyn-hobo-30-ch133",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-33-1",
+    "productId": "brooklyn-hobo-30-ch133",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-33-2",
+    "productId": "brooklyn-hobo-30-ch133",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-34-0",
+    "productId": "brooklyn-shoulder-bag-28-in-burgundy-ci134",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-34-1",
+    "productId": "brooklyn-shoulder-bag-28-in-burgundy-ci134",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-01-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-34-2",
+    "productId": "brooklyn-shoulder-bag-28-in-burgundy-ci134",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-34-3",
+    "productId": "brooklyn-shoulder-bag-28-in-burgundy-ci134",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-36-0",
+    "productId": "brooklyn-shoulder-bag-23-in-black-pebble-ck136",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-37-0",
+    "productId": "chelsea-shoulder-bag-23-cl137",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-07-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-37-1",
+    "productId": "chelsea-shoulder-bag-23-cl137",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-09-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-38-0",
+    "productId": "chelsea-shoulder-bag-30-in-suede-cm138",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-02-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-38-1",
+    "productId": "chelsea-shoulder-bag-30-in-suede-cm138",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-11-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-38-2",
+    "productId": "chelsea-shoulder-bag-30-in-suede-cm138",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-39-0",
+    "productId": "chelsea-shoulder-bag-30-in-olive-cn139",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-39-1",
+    "productId": "chelsea-shoulder-bag-30-in-olive-cn139",
+    "author": "Sophie L.",
+    "rating": 2,
+    "title": "Love it",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-40-0",
+    "productId": "chelsea-shoulder-bag-26-with-chain-co140",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-40-1",
+    "productId": "chelsea-shoulder-bag-26-with-chain-co140",
+    "author": "Jack M.",
+    "rating": 2,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-09-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-41-0",
+    "productId": "chelsea-baguette-bag-cp141",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-41-1",
+    "productId": "chelsea-baguette-bag-cp141",
+    "author": "Priya S.",
+    "rating": 3,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+    "id": "rv-41-2",
+    "productId": "chelsea-baguette-bag-cp141",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-06-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-41-3",
+    "productId": "chelsea-baguette-bag-cp141",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-41-4",
+    "productId": "chelsea-baguette-bag-cp141",
+    "author": "Hannah B.",
+    "rating": 2,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-42-0",
+    "productId": "jet-shoulder-bag-30-cq142",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-42-1",
+    "productId": "jet-shoulder-bag-30-cq142",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-42-2",
+    "productId": "jet-shoulder-bag-30-cq142",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-07-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-42-3",
+    "productId": "jet-shoulder-bag-30-cq142",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-03-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-42-4",
+    "productId": "jet-shoulder-bag-30-cq142",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-06-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-42-5",
+    "productId": "jet-shoulder-bag-30-cq142",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-08-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-43-0",
+    "productId": "jet-shoulder-bag-in-suede-cr143",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-43-1",
+    "productId": "jet-shoulder-bag-in-suede-cr143",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-02-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-44-0",
+    "productId": "jet-mini-shoulder-bag-cs144",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-02-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-44-1",
+    "productId": "jet-mini-shoulder-bag-cs144",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-07-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-44-2",
+    "productId": "jet-mini-shoulder-bag-cs144",
+    "author": "Sophie L.",
+    "rating": 2,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-44-3",
+    "productId": "jet-mini-shoulder-bag-cs144",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-44-4",
+    "productId": "jet-mini-shoulder-bag-cs144",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-44-5",
+    "productId": "jet-mini-shoulder-bag-cs144",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-45-0",
+    "productId": "rowan-satchel-in-signature-canvas-ct145",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-46-0",
+    "productId": "rowan-satchel-cu146",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-06-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-46-1",
+    "productId": "rowan-satchel-cu146",
+    "author": "Jack M.",
+    "rating": 2,
+    "title": "Beautiful colour",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-47-0",
+    "productId": "rowan-satchel-in-suede-cv147",
+    "author": "Sophie L.",
+    "rating": 2,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-07-14T00:00:00.000Z"
+  },
+  {
+    "id": "rv-47-1",
+    "productId": "rowan-satchel-in-suede-cv147",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-47-2",
+    "productId": "rowan-satchel-in-suede-cv147",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-03-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-49-0",
+    "productId": "rowan-crossbody-cx149",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-49-1",
+    "productId": "rowan-crossbody-cx149",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-49-2",
+    "productId": "rowan-crossbody-cx149",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-49-3",
+    "productId": "rowan-crossbody-cx149",
+    "author": "Sophie L.",
+    "rating": 3,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-49-4",
+    "productId": "rowan-crossbody-cx149",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-01-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-49-5",
+    "productId": "rowan-crossbody-cx149",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-50-0",
+    "productId": "kisslock-frame-bag-in-signature-canvas-cy150",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-08-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-51-0",
+    "productId": "swinger-bag-20-in-signature-canvas-cz151",
+    "author": "Amelia R.",
+    "rating": 2,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-04-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-51-1",
+    "productId": "swinger-bag-20-in-signature-canvas-cz151",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-09-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-51-2",
+    "productId": "swinger-bag-20-in-signature-canvas-cz151",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-51-3",
+    "productId": "swinger-bag-20-in-signature-canvas-cz151",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-06-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-51-4",
+    "productId": "swinger-bag-20-in-signature-canvas-cz151",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-51-5",
+    "productId": "swinger-bag-20-in-signature-canvas-cz151",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-09-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-52-0",
+    "productId": "coach-originals-shoulder-bag-in-signature-canvas-ca152",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-52-1",
+    "productId": "coach-originals-shoulder-bag-in-signature-canvas-ca152",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-52-2",
+    "productId": "coach-originals-shoulder-bag-in-signature-canvas-ca152",
+    "author": "Olivia T.",
+    "rating": 2,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-08-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-52-3",
+    "productId": "coach-originals-shoulder-bag-in-signature-canvas-ca152",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-08-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-52-4",
+    "productId": "coach-originals-shoulder-bag-in-signature-canvas-ca152",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-01-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-53-0",
+    "productId": "coach-originals-pocket-crossbody-in-signature-canvas-cb153",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-04-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-53-1",
+    "productId": "coach-originals-pocket-crossbody-in-signature-canvas-cb153",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-08-09T00:00:00.000Z"
+  },
+  {
+    "id": "rv-54-0",
+    "productId": "coach-originals-camera-bag-in-signature-canvas-cc154",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-54-1",
+    "productId": "coach-originals-camera-bag-in-signature-canvas-cc154",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-03-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-54-2",
+    "productId": "coach-originals-camera-bag-in-signature-canvas-cc154",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-02-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-54-3",
+    "productId": "coach-originals-camera-bag-in-signature-canvas-cc154",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-54-4",
+    "productId": "coach-originals-camera-bag-in-signature-canvas-cc154",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-04-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-55-0",
+    "productId": "coachtopia-loop-hobo-in-checkerboard-cd155",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-55-1",
+    "productId": "coachtopia-loop-hobo-in-checkerboard-cd155",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-08-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-56-0",
+    "productId": "coachtopia-loop-shoulder-bag-ce156",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-56-1",
+    "productId": "coachtopia-loop-shoulder-bag-ce156",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-06-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-56-2",
+    "productId": "coachtopia-loop-shoulder-bag-ce156",
+    "author": "Sophie L.",
+    "rating": 3,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-57-0",
+    "productId": "coachtopia-shearling-bucket-bag-cf157",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-08-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-57-1",
+    "productId": "coachtopia-shearling-bucket-bag-cf157",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-59-0",
+    "productId": "cargo-tote-42-ch159",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-01-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-60-0",
+    "productId": "cargo-tote-31-ci160",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-60-1",
+    "productId": "cargo-tote-31-ci160",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-60-2",
+    "productId": "cargo-tote-31-ci160",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-06-09T00:00:00.000Z"
+  },
+  {
+    "id": "rv-60-3",
+    "productId": "cargo-tote-31-ci160",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-60-4",
+    "productId": "cargo-tote-31-ci160",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-08-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-60-5",
+    "productId": "cargo-tote-31-ci160",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-06-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-64-0",
+    "productId": "bandit-crossbody-in-suede-cm164",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-64-1",
+    "productId": "bandit-crossbody-in-suede-cm164",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-66-0",
+    "productId": "charter-backpack-co166",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-03-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-66-1",
+    "productId": "charter-backpack-co166",
+    "author": "Jack M.",
+    "rating": 3,
+    "title": "Great quality",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-66-2",
+    "productId": "charter-backpack-co166",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-66-3",
+    "productId": "charter-backpack-co166",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-67-0",
+    "productId": "charter-backpack-24-cp167",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-67-1",
+    "productId": "charter-backpack-24-cp167",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-04-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-67-2",
+    "productId": "charter-backpack-24-cp167",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-11T00:00:00.000Z"
+  },
+  {
+    "id": "rv-67-3",
+    "productId": "charter-backpack-24-cp167",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-02-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-68-0",
+    "productId": "charter-slim-backpack-cq168",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-69-0",
+    "productId": "charter-tote-40-cr169",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-69-1",
+    "productId": "charter-tote-40-cr169",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-69-2",
+    "productId": "charter-tote-40-cr169",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-70-0",
+    "productId": "charter-north-south-tote-cs170",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-70-1",
+    "productId": "charter-north-south-tote-cs170",
+    "author": "Grace P.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-70-2",
+    "productId": "charter-north-south-tote-cs170",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-08-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-70-3",
+    "productId": "charter-north-south-tote-cs170",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-70-4",
+    "productId": "charter-north-south-tote-cs170",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-71-0",
+    "productId": "charter-crossbody-in-suede-ct171",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-71-1",
+    "productId": "charter-crossbody-in-suede-ct171",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-72-0",
+    "productId": "charter-sling-bag-cu172",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-08-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-72-1",
+    "productId": "charter-sling-bag-cu172",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-72-2",
+    "productId": "charter-sling-bag-cu172",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-09-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-72-3",
+    "productId": "charter-sling-bag-cu172",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-03-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-73-0",
+    "productId": "long-zip-around-wallet-in-signature-canvas-cv173",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-73-1",
+    "productId": "long-zip-around-wallet-in-signature-canvas-cv173",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-73-2",
+    "productId": "long-zip-around-wallet-in-signature-canvas-cv173",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-01-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-73-3",
+    "productId": "long-zip-around-wallet-in-signature-canvas-cv173",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-08-14T00:00:00.000Z"
+  },
+  {
+    "id": "rv-74-0",
+    "productId": "medium-corner-zip-wallet-in-signature-canvas-cw174",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-08-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-74-1",
+    "productId": "medium-corner-zip-wallet-in-signature-canvas-cw174",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-03-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-75-0",
+    "productId": "snap-wallet-in-signature-canvas-cx175",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-09-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-75-1",
+    "productId": "snap-wallet-in-signature-canvas-cx175",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-03-11T00:00:00.000Z"
+  },
+  {
+    "id": "rv-75-2",
+    "productId": "snap-wallet-in-signature-canvas-cx175",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-75-3",
+    "productId": "snap-wallet-in-signature-canvas-cx175",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-06-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-75-4",
+    "productId": "snap-wallet-in-signature-canvas-cx175",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-01-09T00:00:00.000Z"
+  },
+  {
+    "id": "rv-75-5",
+    "productId": "snap-wallet-in-signature-canvas-cx175",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-76-0",
+    "productId": "card-case-in-signature-canvas-cy176",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-76-1",
+    "productId": "card-case-in-signature-canvas-cy176",
+    "author": "Olivia T.",
+    "rating": 2,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-76-2",
+    "productId": "card-case-in-signature-canvas-cy176",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-76-3",
+    "productId": "card-case-in-signature-canvas-cy176",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-76-4",
+    "productId": "card-case-in-signature-canvas-cy176",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-76-5",
+    "productId": "card-case-in-signature-canvas-cy176",
+    "author": "Olivia T.",
+    "rating": 3,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-77-0",
+    "productId": "ellie-suede-bootie-cz177",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-05-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-77-1",
+    "productId": "ellie-suede-bootie-cz177",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-77-2",
+    "productId": "ellie-suede-bootie-cz177",
+    "author": "Mert K.",
+    "rating": 2,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-77-3",
+    "productId": "ellie-suede-bootie-cz177",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-78-0",
+    "productId": "nyla-fisherman-sandal-ca178",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-78-1",
+    "productId": "nyla-fisherman-sandal-ca178",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-01-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-79-0",
+    "productId": "strappy-leather-sandal-cb179",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-06-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-79-1",
+    "productId": "strappy-leather-sandal-cb179",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-79-2",
+    "productId": "strappy-leather-sandal-cb179",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-04-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-79-3",
+    "productId": "strappy-leather-sandal-cb179",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-04-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-79-4",
+    "productId": "strappy-leather-sandal-cb179",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-80-0",
+    "productId": "clip-court-sneaker-cc180",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-80-1",
+    "productId": "clip-court-sneaker-cc180",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-80-2",
+    "productId": "clip-court-sneaker-cc180",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-03-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-80-3",
+    "productId": "clip-court-sneaker-cc180",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-09-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-80-4",
+    "productId": "clip-court-sneaker-cc180",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-81-0",
+    "productId": "lowline-low-top-sneaker-cd181",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-82-0",
+    "productId": "high-line-sneaker-ce182",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-82-1",
+    "productId": "high-line-sneaker-ce182",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-09-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-82-2",
+    "productId": "high-line-sneaker-ce182",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-82-3",
+    "productId": "high-line-sneaker-ce182",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-82-4",
+    "productId": "high-line-sneaker-ce182",
+    "author": "Hannah B.",
+    "rating": 2,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-04-15T00:00:00.000Z"
+  },
+  {
+    "id": "rv-83-0",
+    "productId": "denim-shirt-dress-cf183",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-83-1",
+    "productId": "denim-shirt-dress-cf183",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-83-2",
+    "productId": "denim-shirt-dress-cf183",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-04-19T00:00:00.000Z"
+  },
+  {
+    "id": "rv-84-0",
+    "productId": "essential-graphic-t-shirt-cg184",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-84-1",
+    "productId": "essential-graphic-t-shirt-cg184",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-84-2",
+    "productId": "essential-graphic-t-shirt-cg184",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-07-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-84-3",
+    "productId": "essential-graphic-t-shirt-cg184",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "rv-84-4",
+    "productId": "essential-graphic-t-shirt-cg184",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-84-5",
+    "productId": "essential-graphic-t-shirt-cg184",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-85-0",
+    "productId": "denim-jacket-with-corduroy-collar-ch185",
+    "author": "Olivia T.",
+    "rating": 3,
+    "title": "Worth the price",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-04-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-85-1",
+    "productId": "denim-jacket-with-corduroy-collar-ch185",
+    "author": "Jack M.",
+    "rating": 2,
+    "title": "Beautiful colour",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-85-2",
+    "productId": "denim-jacket-with-corduroy-collar-ch185",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-07-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-87-0",
+    "productId": "leather-hooded-jacket-cj187",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-87-1",
+    "productId": "leather-hooded-jacket-cj187",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-06-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-87-2",
+    "productId": "leather-hooded-jacket-cj187",
+    "author": "Jack M.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-02-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-87-3",
+    "productId": "leather-hooded-jacket-cj187",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-08-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-88-0",
+    "productId": "denim-jacket-ck188",
+    "author": "Amelia R.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-06-14T00:00:00.000Z"
+  },
+  {
+    "id": "rv-88-1",
+    "productId": "denim-jacket-ck188",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-88-2",
+    "productId": "denim-jacket-ck188",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+    "id": "rv-88-3",
+    "productId": "denim-jacket-ck188",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-06-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-89-0",
+    "productId": "suede-shirt-jacket-cl189",
+    "author": "Noah W.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-89-1",
+    "productId": "suede-shirt-jacket-cl189",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-02-06T00:00:00.000Z"
+  },
+  {
+    "id": "rv-89-2",
+    "productId": "suede-shirt-jacket-cl189",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "rv-90-0",
+    "productId": "quilted-liner-jacket-cm190",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+    "id": "rv-91-0",
+    "productId": "moon-and-star-bag-charm-cn191",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-05-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-92-0",
+    "productId": "celestial-bag-charm-co192",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-02-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-92-1",
+    "productId": "celestial-bag-charm-co192",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-06-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-92-2",
+    "productId": "celestial-bag-charm-co192",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-92-3",
+    "productId": "celestial-bag-charm-co192",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-92-4",
+    "productId": "celestial-bag-charm-co192",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-92-5",
+    "productId": "celestial-bag-charm-co192",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-02-23T00:00:00.000Z"
+  },
+  {
+    "id": "rv-93-0",
+    "productId": "knit-hood-cp193",
+    "author": "Olivia T.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-93-1",
+    "productId": "knit-hood-cp193",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+    "id": "rv-93-2",
+    "productId": "knit-hood-cp193",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-93-3",
+    "productId": "knit-hood-cp193",
+    "author": "Hannah B.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-09-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-93-4",
+    "productId": "knit-hood-cp193",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "rv-93-5",
+    "productId": "knit-hood-cp193",
+    "author": "Noah W.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-04-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-94-0",
+    "productId": "bow-knit-balaclava-cq194",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Great quality",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+    "id": "rv-94-1",
+    "productId": "bow-knit-balaclava-cq194",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Great quality",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-07-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-94-2",
+    "productId": "bow-knit-balaclava-cq194",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-94-3",
+    "productId": "bow-knit-balaclava-cq194",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+    "id": "rv-95-0",
+    "productId": "small-trifold-wallet-in-signature-canvas-cr195",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Love it",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-05-03T00:00:00.000Z"
+  },
+  {
+    "id": "rv-95-1",
+    "productId": "small-trifold-wallet-in-signature-canvas-cr195",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-04-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-96-0",
+    "productId": "corner-zip-wristlet-in-signature-canvas-cs196",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-11-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-96-1",
+    "productId": "corner-zip-wristlet-in-signature-canvas-cs196",
+    "author": "Priya S.",
+    "rating": 4,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-08-01T00:00:00.000Z"
+  },
+  {
+    "id": "rv-96-2",
+    "productId": "corner-zip-wristlet-in-signature-canvas-cs196",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-06-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-96-3",
+    "productId": "corner-zip-wristlet-in-signature-canvas-cs196",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-96-4",
+    "productId": "corner-zip-wristlet-in-signature-canvas-cs196",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-11T00:00:00.000Z"
+  },
+  {
+    "id": "rv-97-0",
+    "productId": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-03-11T00:00:00.000Z"
+  },
+  {
+    "id": "rv-97-1",
+    "productId": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "author": "Mert K.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Fits my phone, keys and a small notebook. The strap is comfortable.",
+    "createdAt": "2026-03-07T00:00:00.000Z"
+  },
+  {
+    "id": "rv-97-2",
+    "productId": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "author": "Mert K.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "rv-97-3",
+    "productId": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "author": "Jack M.",
+    "rating": 4,
+    "title": "Everyday favourite",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-04-16T00:00:00.000Z"
+  },
+  {
+    "id": "rv-97-4",
+    "productId": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "author": "Priya S.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-97-5",
+    "productId": "coach-blue-eau-de-toilette-60-ml-ct197",
+    "author": "Jack M.",
+    "rating": 3,
+    "title": "Great quality",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-02-24T00:00:00.000Z"
+  },
+  {
+    "id": "rv-98-0",
+    "productId": "coach-blue-eau-de-toilette-100-ml-cu198",
+    "author": "Olivia T.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-01-18T00:00:00.000Z"
+  },
+  {
+    "id": "rv-98-1",
+    "productId": "coach-blue-eau-de-toilette-100-ml-cu198",
+    "author": "Hannah B.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-04-20T00:00:00.000Z"
+  },
+  {
+    "id": "rv-98-2",
+    "productId": "coach-blue-eau-de-toilette-100-ml-cu198",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-14T00:00:00.000Z"
+  },
+  {
+    "id": "rv-98-3",
+    "productId": "coach-blue-eau-de-toilette-100-ml-cu198",
+    "author": "Sophie L.",
+    "rating": 3,
+    "title": "Great quality",
+    "body": "The leather feels sturdy and the stitching is neat. I use it every day.",
+    "createdAt": "2026-06-28T00:00:00.000Z"
+  },
+  {
+    "id": "rv-98-4",
+    "productId": "coach-blue-eau-de-toilette-100-ml-cu198",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "Perfect size",
+    "body": "Smaller than I expected, check the dimensions before ordering.",
+    "createdAt": "2026-05-22T00:00:00.000Z"
+  },
+  {
+    "id": "rv-100-0",
+    "productId": "coach-floral-eau-de-parfum-90-ml-cw200",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Beautiful colour",
+    "body": "Bought it as a gift and it was a big hit.",
+    "createdAt": "2026-06-27T00:00:00.000Z"
+  },
+  {
+    "id": "rv-100-1",
+    "productId": "coach-floral-eau-de-parfum-90-ml-cw200",
+    "author": "Sophie L.",
+    "rating": 4,
+    "title": "Worth the price",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-02-12T00:00:00.000Z"
+  },
+  {
+    "id": "rv-100-2",
+    "productId": "coach-floral-eau-de-parfum-90-ml-cw200",
+    "author": "Grace P.",
+    "rating": 5,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "rv-101-0",
+    "productId": "coach-love-eau-de-parfum-50-ml-cx201",
+    "author": "Amelia R.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-06-10T00:00:00.000Z"
+  },
+  {
+    "id": "rv-101-1",
+    "productId": "coach-love-eau-de-parfum-50-ml-cx201",
+    "author": "Jack M.",
+    "rating": 2,
+    "title": "Beautiful colour",
+    "body": "Arrived quickly and nicely packed. Would buy again.",
+    "createdAt": "2026-08-17T00:00:00.000Z"
+  },
+  {
+    "id": "rv-101-2",
+    "productId": "coach-love-eau-de-parfum-50-ml-cx201",
+    "author": "Sophie L.",
+    "rating": 5,
+    "title": "A bit small for me",
+    "body": "Colour is slightly darker than in the photos but I still like it.",
+    "createdAt": "2026-04-28T00:00:00.000Z"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "tabby",
+    "name": "Tabby",
+    "tagline": "An icon, reimagined",
+    "description": "Soft leather, signature hardware and a shape that has become a COACH signature.",
+    "heroColor": "#0a0a0a"
+  },
+  {
+    "slug": "brooklyn",
+    "name": "Brooklyn",
+    "tagline": "The everyday hobo",
+    "description": "Slouchy, roomy shoulder bags in soft pebbled leather.",
+    "heroColor": "#2b2622"
+  },
+  {
+    "slug": "chelsea",
+    "name": "Chelsea",
+    "tagline": "Soft structure",
+    "description": "Folded-flap shoulder bags with a clean, minimal line.",
+    "heroColor": "#3a3a36"
+  },
+  {
+    "slug": "jet",
+    "name": "Jet",
+    "tagline": "Sleek and simple",
+    "description": "A sculpted shoulder bag for day and night.",
+    "heroColor": "#1b1b1b"
+  },
+  {
+    "slug": "rowan",
+    "name": "Rowan",
+    "tagline": "Modern satchels",
+    "description": "Structured satchels with top handles and a detachable strap.",
+    "heroColor": "#5a3a28"
+  },
+  {
+    "slug": "coach-originals",
+    "name": "Coach Originals",
+    "tagline": "From the archive",
+    "description": "Archival COACH shapes in Signature canvas.",
+    "heroColor": "#6b4f3a"
+  },
+  {
+    "slug": "coachtopia",
+    "name": "Coachtopia",
+    "tagline": "Circular craft",
+    "description": "Bags made with recycled and reused materials.",
+    "heroColor": "#2f4a3a"
+  },
+  {
+    "slug": "charter",
+    "name": "Charter",
+    "tagline": "Men's essentials",
+    "description": "Backpacks and totes built for the commute.",
+    "heroColor": "#1f1f1f"
+  },
+  {
+    "slug": "signature",
+    "name": "Signature",
+    "tagline": "The COACH monogram",
+    "description": "Wallets, shoes, ready-to-wear and fragrance.",
+    "heroColor": "#8a6d3b"
+  }
+]

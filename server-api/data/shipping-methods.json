@@ -1,0 +1,23 @@
+[
+  {
+    "id": "standard",
+    "name": "Standard Delivery",
+    "description": "3–5 working days",
+    "price": 495,
+    "freeOver": 25000
+  },
+  {
+    "id": "express",
+    "name": "Express Delivery",
+    "description": "1–2 working days",
+    "price": 1200,
+    "freeOver": null
+  },
+  {
+    "id": "click-collect",
+    "name": "Click & Collect",
+    "description": "Collect in store in 2–4 days",
+    "price": 0,
+    "freeOver": null
+  }
+]

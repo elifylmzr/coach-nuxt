@@ -1,0 +1,42 @@
+[
+  {
+    "id": "s1",
+    "name": "Regent Street",
+    "city": "London",
+    "address": "1 Example Street, London W1 0AA",
+    "phone": "020 0000 0001",
+    "hours": "Mon–Sat 10:00–20:00, Sun 12:00–18:00"
+  },
+  {
+    "id": "s2",
+    "name": "Covent Garden",
+    "city": "London",
+    "address": "2 Sample Row, London WC2 0BB",
+    "phone": "020 0000 0002",
+    "hours": "Mon–Sat 10:00–20:00, Sun 12:00–18:00"
+  },
+  {
+    "id": "s3",
+    "name": "Trafford",
+    "city": "Manchester",
+    "address": "3 Demo Way, Manchester M17 0CC",
+    "phone": "0161 000 0003",
+    "hours": "Mon–Sun 10:00–21:00"
+  },
+  {
+    "id": "s4",
+    "name": "Bicester Village",
+    "city": "Bicester",
+    "address": "4 Placeholder Lane, Bicester OX26 0DD",
+    "phone": "01869 000 004",
+    "hours": "Mon–Sun 09:00–20:00"
+  },
+  {
+    "id": "s5",
+    "name": "Princes Street",
+    "city": "Edinburgh",
+    "address": "5 Mock Avenue, Edinburgh EH2 0EE",
+    "phone": "0131 000 0005",
+    "hours": "Mon–Sat 09:30–19:00, Sun 11:00–18:00"
+  }
+]
