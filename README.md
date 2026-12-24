@@ -198,13 +198,13 @@ Misafir sepeti/favorileri `localStorage`'da tutulur ve girişte Firestore'dakile
 | Form doğrulama | 4 | 9 (giriş, kayıt, şifre sıfırlama, adres, ödeme, profil, iletişim, yorum, bülten) |
 | Git commit | 50 | **Karşılanmadı.** Proje yerelde geliştirilip GitHub'a sonradan toplu yüklendi |
 
-Bonus: Vitest birim testleri (9 test), erişilebilirlik (aria etiketleri, odak halkaları, klavye ile ESC/menü, “Skip to content”).
+Bonus: Vitest birim testleri (12 test), erişilebilirlik (aria etiketleri, odak halkaları, klavye ile ESC/menü, “Skip to content”).
 
 ## Bilinen eksikler
 
 - Elimizdeki fotoğraf sayısı (56 set) ürün sayısından az olduğu için bazı fotoğraflar birden fazla üründe tekrar kullanılır.
 - Temel 16 ürün dışındaki ürünlerin adları gerçek COACH serilerinden türetilmiştir; fiyat/puanları temsilîdir.
-- Firebase modu, gerçek bir Firebase projesine bağlanarak ayrıca test edilmelidir (demo modu uçtan uca test edildi).
+- Firebase modu gerçek bir Firebase projesinde elle denendi (kayıt, sepet birleştirme, adres, favori, yorum, misafir ve üye siparişi, güvenlik kuralları). Depoda `.env` olmadığı için temiz kurulum demo modunda açılır; kendi projenizi bağlamak için “Firebase kurulumu” adımlarını izleyin. Şifre sıfırlama e-postası denenmedi.
 - Gerçek e-posta gönderimi (sipariş onayı, iletişim formu) simülasyondur; şifre sıfırlama Firebase modunda gerçek e-posta gönderir.
 - Ürün varyantlarında beden seçimi yoktur (yalnızca renk).
 - Lighthouse ölçümü ve canlı yayın (deploy) yapılmadı.
