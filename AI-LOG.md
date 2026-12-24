@@ -101,4 +101,10 @@ Her kayıt: amaç → istem (özet) → çıktı değerlendirmesi → yapılan d
 - **Kim ne yaptı:** Firebase projesini ben açıp koşulları kabul ettim. Yapay zeka benim tarayıcımda e-posta/şifre girişini açtı, Firestore'u kurdu, `firestore.rules`'u yayınladı ve web uygulamasını ekledi. Siteyi kendi bilgisayarımda çalıştırdım; deneme hesabının şifresini ben girdim.
 - **Bulunan hatalar:** kayıttan sonra profil boş kalabiliyordu ve girişten hemen sonra hesap sayfası girişe geri atabiliyordu (`stores/auth.ts`); kurallar bir adresin başka kullanıcıya aktarılmasına izin veriyordu; veri yüklenemezse sayfalar bekleyebiliyordu (`plugins/firebase.client.ts`); seed betiği ikinci çalıştırmada hata veriyordu; hesap sayfaları geliştirme modunda Vue uyarısı veriyordu (`pages/account.vue`).
 - **Doğrulama:** `tests/auth.test.ts` eklendi (iki test eski kodda kaldı, yenisinde geçti). Gerçek Firebase'de seed, kayıt, misafir sepetinin hesaba geçmesi, adres, favori, yorum, misafir ve üye siparişi denendi. Başkasının siparişini/profilini okuma, siparişi değiştirme ve adresi başkasına aktarma denemeleri `permission-denied` ile reddedildi.
-- **Sınır:** `.env` depoya konmadı; bu yüzden temiz kurulum demo modunda açılır. Demo videosu da demo modunda kaydedildi.
+- **Sınır:** `.env` depoya konmadı; bu yüzden temiz kurulum demo modunda açılır. Demo videosu da demo modunda kaydedildi (kayıt 20'de Firebase bölümü eklendi).
+
+### 20. Videoya karşılaştırma ve Firebase bölümü
+- **İstem:** Videoda gerçek siteyle yan yana karşılaştırma ve gerçek Firebase de olsun.
+- **Çıktı:** Benim tarayıcımda uk.coach.com ile projenin ana sayfa, kategori, arama ve ürün sayfaları aynı boyutta çekilip yan yana kondu. Gerçek Firebase'de verilen bir sipariş, sipariş onayında ve Firebase panelinde aynı numarayla gösterildi. Süre 7:30'da kalsın diye marka, kampanya, iletişim, mağaza ve bazı kod sahneleri çıkarıldı.
+- **Bulunan hata:** Karşılaştırma sırasında “tabby 26” aramasında öneri çıkmadığı görüldü; öneriler artık kelime kelime arıyor (`server-api/src/routes/catalog.ts`).
+- **Sınır:** Bu iki bölüm ekran görüntüsüdür; diğer akışlar demo modunda ekran kaydıdır.
