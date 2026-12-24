@@ -38,6 +38,7 @@ const reached = (s: (typeof steps)[number]): boolean => !!order.value && steps.i
 .track span { height: 4px; background: var(--line); }
 .track li.on { color: var(--ink); }
 .track li.on span { background: var(--ink); }
+@media (max-width: 767px) { .track { gap: 4px; } .track li { font-size: 9px; letter-spacing: 0; } }
 .info { margin-top: 24px; }
 .info address { font-style: normal; font-size: 14px; line-height: 1.6; }
 </style>
