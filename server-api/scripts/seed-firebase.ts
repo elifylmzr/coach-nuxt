@@ -5,7 +5,7 @@
  */
 import { initializeApp } from 'firebase/app'
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword } from 'firebase/auth'
-import { getFirestore, doc, setDoc } from 'firebase/firestore'
+import { getFirestore, doc, setDoc, getDocs, collection, query, where } from 'firebase/firestore'
 import type { Order, User } from '../../types/index'
 
 const env = (k: string): string => {
@@ -33,6 +33,8 @@ const order: Order = {
   shippingMethodId: 'standard', payment: { method: 'card', cardHolder: 'Demo User', cardLast4: '4242' },
   totals: { subtotal: 47500, discount: 0, shipping: 0, total: 47500 }, promoCode: null,
 }
-await setDoc(doc(db, 'orders', order.id), order)
+// Kurallar gereği sipariş sonradan değiştirilemez; betik ikinci kez çalışırsa mevcut siparişe dokunma
+const mine = await getDocs(query(collection(db, 'orders'), where('userId', '==', uid)))
+if (!mine.docs.some((d) => d.id === order.id)) await setDoc(doc(db, 'orders', order.id), order)
 console.log(`Seeded user ${email} (${uid}) and order ${order.id}`)
 process.exit(0)
