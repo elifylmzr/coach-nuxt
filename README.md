@@ -196,7 +196,7 @@ Misafir sepeti/favorileri `localStorage`'da tutulur ve girişte Firestore'dakile
 | TypeScript tip/arayüz | 12 | 40+ (`types/index.ts`) |
 | Responsive kırılım | 3 | < 768 · 768–1023 · ≥ 1024 |
 | Form doğrulama | 4 | 9 (giriş, kayıt, şifre sıfırlama, adres, ödeme, profil, iletişim, yorum, bülten) |
-| Git commit | 50 | **Öğrenci tarafından tamamlanacak** (bkz. bilinen eksikler) |
+| Git commit | 50 | **Karşılanmadı.** Proje yerelde geliştirilip GitHub'a sonradan toplu yüklendi |
 
 Bonus: Vitest birim testleri (9 test), erişilebilirlik (aria etiketleri, odak halkaları, klavye ile ESC/menü, “Skip to content”).
 
@@ -208,3 +208,5 @@ Bonus: Vitest birim testleri (9 test), erişilebilirlik (aria etiketleri, odak h
 - Gerçek e-posta gönderimi (sipariş onayı, iletişim formu) simülasyondur; şifre sıfırlama Firebase modunda gerçek e-posta gönderir.
 - Ürün varyantlarında beden seçimi yoktur (yalnızca renk).
 - Lighthouse ölçümü ve canlı yayın (deploy) yapılmadı.
+- Git geçmişi 50 commit asgarisinin altındadır (yukarıdaki tablo).
+- Demo videosunda hedef siteyle yan yana karşılaştırma yoktur; süre 7,5 dakikadır ve kayıt demo modunda yapılmıştır.
