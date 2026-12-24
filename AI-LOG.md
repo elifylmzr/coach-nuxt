@@ -95,3 +95,10 @@ Her kayıt: amaç → istem (özet) → çıktı değerlendirmesi → yapılan d
 - **GitHub:** Depoyu açıp dosyaları tarayıcıdan parça parça yükledim. 41 fotoğraf yanlış klasöre gitti (`products` içinde ikinci bir `public` oluştu) ve noktayla başlayan iki dosya atlandı.
 - **Düzeltme:** Yapay zeka depoyu projeyle karşılaştırıp eksikleri buldu; benim onayımla web editöründe fotoğrafları doğru klasöre taşıdı, `.gitignore` ve `.env.example` dosyalarını ekledi. Son kontrolde depo projeyle birebir aynıydı.
 - **Bu kayıt:** Metni bu oturumdaki kararlarıma dayanarak yapay zeka yazdı, ben onayladım.
+
+### 19. Gerçek Firebase projesine bağlama
+- **İstem:** “Yapak bunu” (Firebase'i gerçekten bağlayalım).
+- **Kim ne yaptı:** Firebase projesini ben açıp koşulları kabul ettim. Yapay zeka benim tarayıcımda e-posta/şifre girişini açtı, Firestore'u kurdu, `firestore.rules`'u yayınladı ve web uygulamasını ekledi. Siteyi kendi bilgisayarımda çalıştırdım; deneme hesabının şifresini ben girdim.
+- **Bulunan hatalar:** kayıttan sonra profil boş kalabiliyordu ve girişten hemen sonra hesap sayfası girişe geri atabiliyordu (`stores/auth.ts`); kurallar bir adresin başka kullanıcıya aktarılmasına izin veriyordu; veri yüklenemezse sayfalar bekleyebiliyordu (`plugins/firebase.client.ts`); seed betiği ikinci çalıştırmada hata veriyordu; hesap sayfaları geliştirme modunda Vue uyarısı veriyordu (`pages/account.vue`).
+- **Doğrulama:** `tests/auth.test.ts` eklendi (iki test eski kodda kaldı, yenisinde geçti). Gerçek Firebase'de seed, kayıt, misafir sepetinin hesaba geçmesi, adres, favori, yorum, misafir ve üye siparişi denendi. Başkasının siparişini/profilini okuma, siparişi değiştirme ve adresi başkasına aktarma denemeleri `permission-denied` ile reddedildi.
+- **Sınır:** `.env` depoya konmadı; bu yüzden temiz kurulum demo modunda açılır. Demo videosu da demo modunda kaydedildi.
