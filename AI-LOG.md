@@ -3,8 +3,7 @@
 Kullanılan araç: **Claude (claude.ai, ajan modu — dosya okuma/yazma, terminal, başsız tarayıcı)**.
 Her kayıt: amaç → istem (özet) → çıktı değerlendirmesi → yapılan düzeltmeler.
 
-> Not (Elif): Aşağıdaki 1–14 numaralı kayıtlar, projenin Claude ile Nuxt'a taşındığı oturumu belgeler.
-> Bundan sonra kendi yaptığım değişiklikleri ve savunma hazırlığında anladığım/düzelttiğim noktaları 15. kayıttan itibaren ekleyeceğim.
+> Not (Elif): 1–14 numaralı kayıtlar projenin Claude ile Nuxt'a taşınmasını, 15–17 sonraki düzeltmeleri, 18 ise benim kararlarımı ve teslim sürecini belgeler.
 
 ---
 
@@ -90,6 +89,9 @@ Her kayıt: amaç → istem (özet) → çıktı değerlendirmesi → yapılan d
   orijinaldeki gibi £250 üzeri ücretsiz, altı £4.95. Video bu sürüm üzerinde yeniden kaydedildi (tam 7:30).
 - **Düzeltme:** Kaynak veride materyal yazımı tutarsızdı (LEATHER/Leather/Other) → normalize edildi. Demo siparişte kalan uydurma ürün adı Tabby 26 ile değiştirildi.
 
-### 18. (Elif — kendi kayıtlarım buraya)
-- **Ne yaptım:**
-- **Yapay zekanın çıktısında neyi değiştirdim / neden:**
+### 18. Benim kararlarım ve teslim (Elif)
+- **Tasarım:** İlk sürümde koleksiyon adları (Harbor, Meridian …) ve tasarım uydurmaydı. Kabul etmedim; sitenin kendi gönderdiğim mağazaya göre ve gerçek Coach çantalarıyla yeniden yapılmasını istedim (sonucu kayıt 17'de).
+- **Video:** Sürenin 7,5 dakika olmasını istedim. Hocanın mesajlarını ileterek kodun ve arayüzün birlikte gösterilmesini sağladım. Seslendirme yapamadığım için başa bir not ekletip anlatımı altyazılı bıraktım.
+- **GitHub:** Depoyu açıp dosyaları tarayıcıdan parça parça yükledim. 41 fotoğraf yanlış klasöre gitti (`products` içinde ikinci bir `public` oluştu) ve noktayla başlayan iki dosya atlandı.
+- **Düzeltme:** Yapay zeka depoyu projeyle karşılaştırıp eksikleri buldu; benim onayımla web editöründe fotoğrafları doğru klasöre taşıdı, `.gitignore` ve `.env.example` dosyalarını ekledi. Son kontrolde depo projeyle birebir aynıydı.
+- **Bu kayıt:** Metni bu oturumdaki kararlarıma dayanarak yapay zeka yazdı, ben onayladım.
