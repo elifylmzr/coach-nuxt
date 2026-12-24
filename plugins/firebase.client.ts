@@ -28,9 +28,14 @@ export default defineNuxtPlugin(async (nuxtApp) => {
 
   backend.onAuthChange((user) => {
     void afterHydration.then(async () => {
-      await auth.applyUser(user, backend)
-      await Promise.all([cart.load(backend, user?.uid ?? null), favorites.load(backend, user?.uid ?? null), addresses.load(backend, user?.uid ?? null)])
-      auth.markReady()
+      try {
+        await auth.applyUser(user, backend)
+        await Promise.all([cart.load(backend, user?.uid ?? null), favorites.load(backend, user?.uid ?? null), addresses.load(backend, user?.uid ?? null)])
+      } catch (e) {
+        console.error('[coach] Kullanıcı verisi yüklenemedi', e)
+      } finally {
+        auth.markReady() // bağlantı hatasında da middleware'ler sonsuza dek beklemesin
+      }
     })
   })
 
