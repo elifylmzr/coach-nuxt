@@ -281,6 +281,17 @@ specs.forEach((sp, i) => {
   })
 })
 
+// Puanı olup örnek yorumu olmayan ürünlere iki yorum ekle ("1138 reviews" yazıp liste boş kalmasın)
+products.filter((p) => p.reviewCount > 0 && !reviews.some((r) => r.productId === p.id)).forEach((p, i) => {
+  for (const k of [0, 1]) {
+    reviews.push({
+      id: `rx-${i}-${k}`, productId: p.id, author: authors[(i + k * 3) % authors.length] as string, rating: 5 - k,
+      title: reviewTitles[(i + k) % 5] as string, body: reviewBodies[(i + k * 2) % 4] as string,
+      createdAt: new Date(Date.UTC(2026, 9 + k, 3 + i)).toISOString(),
+    })
+  }
+})
+
 const banners: Banner[] = [
   { id: 'b1', eyebrow: 'New season · Autumn 2026', title: 'Quiet luxury, made for every day.', text: 'Discover the new COACH silhouettes: considered leather goods, signature hardware and shapes designed to move with you.', ctaLabel: 'Shop the collection', ctaTo: '/shop/women-bags', background: '#f5f2ec', foreground: '#0a0a0a', image: '/images/products/tabby26-black-0.jpg', caption: 'Tabby Shoulder Bag 26' },
   { id: 'b2', eyebrow: 'The Gift Shop', title: 'Gifts they will keep.', text: 'Find styles for everything the holidays bring — wrapped with care.', ctaLabel: 'Shop gifts', ctaTo: '/campaign/gift-shop', background: '#f5f2ec', foreground: '#0a0a0a', image: '/images/banners/model-1.jpg', caption: 'Tabby Shoulder Bag 26 in Chalk' },
